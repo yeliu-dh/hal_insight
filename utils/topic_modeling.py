@@ -100,27 +100,38 @@ def preprocess_df_for_topic_modeling(df_input, col_axe):
     } 
     
     if col_axe in df.columns:
-        st.write(f"[info] procéder selon **{AXE_COL_MAP.get(col_axe)}**!")
+        st.write(f"[INFO] procéder selon **{AXE_COL_MAP.get(col_axe)}**!")
     else :
-        st.write(f"[info] {AXE_COL_MAP.get(col_axe)} not found in df\nprocéder selon 'Axe original'!")
+        st.write(f"[INFO] {AXE_COL_MAP.get(col_axe)} not found in df\nprocéder selon 'Axe original'!")
         col_axe="axe"
     
     df=df[df[col_axe].notna()]
-    st.write(f"[info] filtrer les données sans axe: {len(df_input)} => {len(df)}")
+    st.write(f"[INFO] filtrer les données sans axe: {len(df_input)} => {len(df)}")
     
     # st.info(df['axe'].value_counts(dropna=False))
     
-        
+    # 1; 3=>[1, 3]    
+    # def parse_axes(x):
+    #     if pd.isna(x):
+    #         return []
+    #     return [
+    #         str(int(float(a))).strip()
+    #         for a in str(x).split(';')
+    #         if str(a).strip()
+    #     ]    
+    # df['axe_list'] = df[col_axe].apply(parse_axes)    
+
+    # 兼容A-E：1; 3=>[1, 3], A => [A]    
     def parse_axes(x):
         if pd.isna(x):
             return []
         return [
-            str(int(float(a))).strip()
-            for a in str(x).split(';')
-            if str(a).strip()
-        ]    
-    
-    df['axe_list'] = df[col_axe].apply(parse_axes)    
+            a.strip().upper()
+            for a in str(x).split(";")
+            if a.strip()
+        ]
+    df["axe_list"] = df[col_axe].apply(parse_axes)
+
     df['true_axe_list'] = df["axe"].apply(parse_axes)#必然存在
     # st.info(df['axe_list'].value_counts(dropna=False))
 

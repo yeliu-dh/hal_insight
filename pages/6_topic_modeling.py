@@ -118,33 +118,7 @@ if "uploaded_df" in st.session_state and st.session_state.uploaded_df is not Non
     )
 
 
-    
-    # 起止日期不超过df中最早最晚日期
-    # if  start_year, start_month, end_year, end_month,
-        # st.warning()
-        
-    # st.markdown("<br>", unsafe_allow_html=True)
-    # min_date = date(date_min.year, date_min.month, 1)
-    # max_date = date(date_max.year, date_max.month, 1)
-    
-    # start_years =end_years= ["*"] + list(range(date_min.year, date_max.year+1, 1))
-    # start_months=end_months= ["*"] + list(range(1, 13)) 
-    
-    # col1, col2 = st.columns(2)
-    # with col1:
-    #     start_year = st.selectbox("Année de début", start_years, index=start_years.index(date_min.year))
-    # with col2:
-    #     start_month = st.selectbox("Mois de début", start_months, index=start_months.index(1))#JAN!
-        
-    # col3, col4 = st.columns(2)
-    # with col3:
-    #     end_year = st.selectbox("Année de fin", end_years, index=end_years.index(date_max.year))
-    # with col4:
-    #     end_month = st.selectbox("Mois de fin", end_months, index=end_months.index(12))
-    # st.markdown("<br>", unsafe_allow_html=True)
-
-    
-    #------------------sous un seul axe-----------------
+    #------------------sous un SEUL axe-----------------
     st.divider()    
     # true col: show
     AXE_COL_MAP={
@@ -160,27 +134,37 @@ if "uploaded_df" in st.session_state and st.session_state.uploaded_df is not Non
             key=f"col_axe")#JAN!
 
     missing_data_warning(df=df_predicted, col=col_axe, show_count=True)
-
-    # col_axe = st.multiselect(
-    #     "Sur quels axes ?",
-    #     options=AXE_COL_MAP.keys(),#["Axe original","Axe prédit","Axe original + prédit"],
-    #     format_func=lambda x: AXE_COL_MAP[x],
-    #     default=["final_axe"]
-    # )    
-    # for col in [col_axe]:
-        # col_en_question="final_axe" if 'final_axe' in df_predicted.columns else 'axe'
-        # show_count= st.checkbox("Afficher le compte des classes ?", value=True, key="show_count")#key用于储存在session state中
-        # show_count=True
-        # missing_data_warning(df=df_predicted, col=col, show_count=show_count)
     st.markdown("<br>", unsafe_allow_html=True)
     
     
     
+    # axe_id = st.multiselect(
+    #     "**Choisir l'axe thématique:**",
+    #     options=["1","2","3","4"],
+    #     default=["3"]
+    # )
+
+
+    #自动识别、拆分df的axe列上有哪些：
+    axe_options = sorted(
+        df_predicted["axe"]
+        .dropna()
+        .str.split(";")
+        .explode()
+        .str.strip()
+        .unique()
+        .tolist()
+    )  
+    # print(axe_options)
+
     axe_id = st.multiselect(
         "**Choisir l'axe thématique:**",
-        options=["1","2","3","4"],
-        default=["3"]
+        options=axe_options,
+        default=axe_options[0]
     )
+
+
+
     st.divider()
     # # 按照axe，predicted_axe, final_axe？
     
@@ -221,7 +205,7 @@ if "uploaded_df" in st.session_state and st.session_state.uploaded_df is not Non
                         start_year, start_month, 
                         end_year, end_month, 
                         date_field_col=date_field_col)
-                    st.write(f"[INFO] Filtrer selon la date de '{date_field_col}': {len(df_predicted)}=>{len(df_filtered)} lignes restent.  \n")    
+                    st.write(f"[INFO] Filtrer selon **la date** de '{date_field_col}': {len(df_predicted)}=>{len(df_filtered)} lignes restent.  \n")    
                 else :
                     df_filtered=df_predicted.copy()
                     st.write(f'[INFO] pas de filtrage de date appliqué!')
@@ -238,7 +222,7 @@ if "uploaded_df" in st.session_state and st.session_state.uploaded_df is not Non
                 st.write(f"[INFO] filtrer selon {col_axe} {','.join(axe_id)}: {len(df_filtered)}=>{len(df_axe)} lignes restent.  \n")    
                 
                 if len(df_axe)==0:
-                    st.warning(f"Aucun article contient l'axe {axe_id[0]}! Choisir un autre axe.")
+                    st.warning(f"Aucun article contient **l'axe** {axe_id[0]}! Choisir un autre axe.")
                 elif len(df_axe)<min_topic_size:
                     st.warning(f"La taille minimale de cluster dépasse le nombre total d'articles sur l'axe {axe_id[0]}!")
                 elif min_topic_size==1:
@@ -277,7 +261,7 @@ if "uploaded_df" in st.session_state and st.session_state.uploaded_df is not Non
                 st.markdown("<br>", unsafe_allow_html=True)
                 st.markdown(
                     """
-                **Note**
+                **Note:**
 
                 - Points colorés : articles regroupés dans un sous-sujet.
                 - Mots-clés noirs : mots-clés représentatifs d'un sous-sujet.
@@ -288,16 +272,4 @@ if "uploaded_df" in st.session_state and st.session_state.uploaded_df is not Non
                 💡 Survolez un point pour afficher le titre et les auteurs de l'article.
                 """
                 )
-                
-                # st.markdown(
-                #     f'*NOTE:*  \n'
-                #     f"les points coloré: les articles classé dans un sous-sujet  \n"
-                #     f"les mots clé noirs : mots clés d'un sous-sujet  \n"
-                #     f"les chiffres : les axes prédits des articles sans axe  \n\n"
-
-                #     f"les points gris : sujet -1, articles non classés/généraux  \n"
-                #     f"les mots clé gris : mots clés des points non classés  \n"    
-                    
-                #     f"rapprocher au point pour consulter le titre et les auteurs d'un article")
-                
-                
+            
