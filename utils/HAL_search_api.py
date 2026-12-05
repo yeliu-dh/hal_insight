@@ -1290,11 +1290,11 @@ def process_df(df, DOMAIN_MAP,
     if "classification_s" in df.columns:
         df=clean_axe_from_classification(df)
         # test:
-        unmatched = df.loc[
-            df["classification_s"].notna() & df["axe"].isna(),
-            "classification_s"
-        ].value_counts()
-        st.write(unmatched)
+        # unmatched = df.loc[
+        #     df["classification_s"].notna() & df["axe"].isna(),
+        #     "classification_s"
+        # ].value_counts()
+        # st.write(unmatched)
 
 
     st.write(f"✔ Axes nettoyés!")
