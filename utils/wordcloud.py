@@ -68,19 +68,24 @@ def generate_wc_param(df, options, group_by, wc_par_lang, exclude_nan, max_words
         )#居中显示
 
         for cat, langs in text_groups.items():#global则只循环一次，axe循环多次，但没有keyness对比             
+            ## cat==axe
             #小图标题
             if group_by=="Global":
                 title=" "
                 
             elif group_by=='axe': # axe
-                axe_map = {
-                    "1": "Performances et responsabilités",
-                    "2": "Société de services et services à la société",
-                    "3": "Innovations, transformations et résistances organisationnelles et sociétales",
-                    "4": "Ouvrages pédagogiques",
-                    "nan":'nan'
-                }
-                title_raw = f"{group_by} {cat} - {axe_map.get(cat, '?')}"
+                # axe_map = {
+                #     "1": "Performances et responsabilités",
+                #     "2": "Société de services et services à la société",
+                #     "3": "Innovations, transformations et résistances organisationnelles et sociétales",
+                #     "4": "Ouvrages pédagogiques",
+                #     "nan":'nan'
+                # }
+                # title_raw = f"{group_by} {cat} - {axe_map.get(cat, '?')}"
+                
+                ## !!不再显示axe具体名称
+                # title_raw = f"{group_by} {cat}"
+                title_raw = f"Axe {cat}"
                 title = wrap_text(title_raw, max_len=50, html=False)
 
             #画图：
@@ -111,13 +116,15 @@ def generate_wc_param(df, options, group_by, wc_par_lang, exclude_nan, max_words
         )
         for cat, langs in text_groups.items():
             cols = st.columns(2)
+
             for i, lang in enumerate(langs.keys()):
                 with cols[i]:
                     if group_by=="Global":
                         title=lang
                     else:
-                        title=f"{group_by} {cat}-{lang}"
-                    
+                        # title=f"{group_by} {cat}-{lang}"                    
+                        title=f"Axe {cat}-{lang}"
+
                     text = langs.get(lang, "").strip()
                     if text:
                         fig = generate_wc(text, max_words, stopwords, title=title)
@@ -446,14 +453,18 @@ def generate_keyness_wc(df, options, exclude_nan, group_by,
     # elif group_by=="Axe" and col_val!=None :
     elif col_val!=None:
         if group_by=="axe":
-            axe_map = {
-                    "1": "Performances et responsabilités",
-                    "2": "Société de services et services à la société",
-                    "3": "Innovations, transformations et résistances organisationnelles et sociétales",
-                    "4": "Ouvrages pédagogiques",
-                    "nan":'nan'
-                }
-            title_raw=f"{group_by} {col_val}-{axe_map.get(col_val,'?')}"            
+            # axe_map = {
+            #         "1": "Performances et responsabilités",
+            #         "2": "Société de services et services à la société",
+            #         "3": "Innovations, transformations et résistances organisationnelles et sociétales",
+            #         "4": "Ouvrages pédagogiques",
+                    
+            #         "nan":'nan'
+            #     }
+            # title_raw=f"{group_by} {col_val}-{axe_map.get(col_val,'?')}"            
+            
+            # 不再显示 axe具体名称：
+            title_raw=f"Axe {col_val}"            
             title = wrap_text(title_raw, max_len=50, html=False)
             fig.suptitle(title, fontsize=16)
             plt.tight_layout(rect=[0, 0, 1, 0.96])

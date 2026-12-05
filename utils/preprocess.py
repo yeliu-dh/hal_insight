@@ -206,5 +206,9 @@ def collect_clean_texts_by_col(df_input, options, stopwords, exclude_nan=False, 
 
     df.drop(columns=["_col_list"], inplace=True, errors="ignore")
 
-    return {k : dict_texts[k] for k in sorted(dict_texts.keys())}#按照顺序重新排序
-
+    # return {k : dict_texts[k] for k in sorted(dict_texts.keys())}#按照顺序重新排序
+    # 嵌套的小字典按照字母排序，保证en，fr,...
+    return {
+        k: dict(sorted(dict_texts[k].items()))
+        for k in sorted(dict_texts.keys())
+    }
