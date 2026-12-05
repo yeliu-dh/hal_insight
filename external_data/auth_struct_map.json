@@ -57,6 +57,12 @@
       "authIdHal_i": "744807",
       "labStructName_s": "Institut de Recherche en Gestion",
       "labStructId_i": "1004418"
+    },
+    {
+      "authIdHal_s": "claire-edey-gamassou",
+      "authIdHal_i": "744807",
+      "labStructName_s": "Institut de Recherche en Gestion",
+      "labStructId_i": "57129"
     }
   ],
   "Stéphanie Mignot-Gerard": [
@@ -141,12 +147,6 @@
       "authIdHal_i": "15033",
       "labStructName_s": "Institut de Recherche en Gestion",
       "labStructId_i": "57129"
-    },
-    {
-      "authIdHal_s": "faten-ben-slimane",
-      "authIdHal_i": "15033",
-      "labStructName_s": "Université Paris-Est",
-      "labStructId_i": "303005"
     }
   ],
   "Éric Gautier": [
@@ -264,13 +264,7 @@
   "Pauline de Pechpeyrou": [
     {
       "authIdHal_s": "pauline-de-pechpeyrou",
-      "authIdHal_i": "9606",
-      "labStructName_s": "Institut de Recherche en Gestion",
-      "labStructId_i": "57129"
-    },
-    {
-      "authIdHal_s": "pauline-de-pechpeyrou",
-      "authIdHal_i": "9606",
+      "authIdHal_i": "0",
       "labStructName_s": "Institut de Recherche en Gestion",
       "labStructId_i": "1004418"
     }
@@ -293,8 +287,8 @@
     {
       "authIdHal_s": "emmanuelle-dubocage",
       "authIdHal_i": "184943",
-      "labStructName_s": "Institut de Recherche en Gestion",
-      "labStructId_i": "1004418"
+      "labStructName_s": "EMLyon Business School",
+      "labStructId_i": "301362"
     }
   ],
   "Laure Lavorata": [
@@ -332,9 +326,15 @@
   "François Grima": [
     {
       "authIdHal_s": "françois-grima",
-      "authIdHal_i": "4627",
+      "authIdHal_i": "0",
       "labStructName_s": "Institut de Recherche en Gestion",
-      "labStructId_i": "1004418"
+      "labStructId_i": "57129"
+    },
+    {
+      "authIdHal_s": "françois-grima",
+      "authIdHal_i": "0",
+      "labStructName_s": "Espaces et Sociétés",
+      "labStructId_i": "59373"
     }
   ],
   "Mathias Szpirglas": [
@@ -568,7 +568,7 @@
   "Olivier Joffre": [
     {
       "authIdHal_s": "olivier-joffre",
-      "authIdHal_i": "5490",
+      "authIdHal_i": "0",
       "labStructName_s": "Institut de Recherche en Gestion",
       "labStructId_i": "1004418"
     }
@@ -733,8 +733,8 @@
     {
       "authIdHal_s": "fatima-shuwaikh",
       "authIdHal_i": "743861",
-      "labStructName_s": "Institut de Recherche en Gestion",
-      "labStructId_i": "1004418"
+      "labStructName_s": "École de management Léonard-de-Vinci",
+      "labStructId_i": "539790"
     }
   ],
   "Ghislaine Garmilis": [
@@ -2227,20 +2227,8 @@
     {
       "authIdHal_s": "christine-noël-lemaitre",
       "authIdHal_i": "1501084",
-      "labStructName_s": "Audencia Business School",
-      "labStructId_i": "456031"
-    },
-    {
-      "authIdHal_s": "christine-noël-lemaitre",
-      "authIdHal_i": "1501084",
-      "labStructName_s": "Aix Marseille Université",
-      "labStructId_i": "198056"
-    },
-    {
-      "authIdHal_s": "christine-noël-lemaitre",
-      "authIdHal_i": "1501084",
-      "labStructName_s": "Laboratoire de théorie du droit",
-      "labStructId_i": "264614"
+      "labStructName_s": "Institut d'histoire de la philosophie",
+      "labStructId_i": "236765"
     }
   ],
   "Cécile Godé": [
@@ -3059,6 +3047,12 @@
       "authIdHal_i": "746570",
       "labStructName_s": "Institut de Recherche en Gestion",
       "labStructId_i": "1004418"
+    },
+    {
+      "authIdHal_s": "anne-sophie-volz-tollet",
+      "authIdHal_i": "746570",
+      "labStructName_s": "Groupe de Recherche en Gestion des Organisations",
+      "labStructId_i": "43255"
     }
   ],
   "Florence Crespin-Mazet": [
@@ -3121,8 +3115,8 @@
     {
       "authIdHal_s": "mamadou-sarr",
       "authIdHal_i": "0",
-      "labStructName_s": "Unité Mixte Internationale \"Environnement Santé Sociétés\"",
-      "labStructId_i": "176345"
+      "labStructName_s": "Institut de Recherche en Gestion",
+      "labStructId_i": "1004418"
     }
   ],
   "Emilie Peneloux": [
@@ -3376,7 +3370,7 @@
   "Jeremy Andrea": [
     {
       "authIdHal_s": "jeremy-andrea",
-      "authIdHal_i": "0",
+      "authIdHal_i": "1711357",
       "labStructName_s": "Institut Pluridisciplinaire Hubert Curien",
       "labStructId_i": "93777"
     }
@@ -3518,7 +3512,7 @@
   "Ulrich Goerlach": [
     {
       "authIdHal_s": "ulrich-goerlach",
-      "authIdHal_i": "0",
+      "authIdHal_i": "1432906",
       "labStructName_s": "Institut Pluridisciplinaire Hubert Curien",
       "labStructId_i": "93777"
     }
@@ -3678,7 +3672,7 @@
   "Aurore Savoy-Navarro": [
     {
       "authIdHal_s": "aurore-savoy-navarro",
-      "authIdHal_i": "0",
+      "authIdHal_i": "1716706",
       "labStructName_s": "Institut de Recherches sur les lois Fondamentales de l'Univers",
       "labStructId_i": "53946"
     }
@@ -3806,7 +3800,7 @@
   "Clément Grimault": [
     {
       "authIdHal_s": "clément-grimault",
-      "authIdHal_i": "0",
+      "authIdHal_i": "1279517",
       "labStructName_s": "Institut Pluridisciplinaire Hubert Curien",
       "labStructId_i": "93777"
     }
@@ -3910,7 +3904,7 @@
   "Saskia Falke": [
     {
       "authIdHal_s": "saskia-falke",
-      "authIdHal_i": "0",
+      "authIdHal_i": "754938",
       "labStructName_s": "Institut Pluridisciplinaire Hubert Curien",
       "labStructId_i": "93777"
     }
@@ -3918,7 +3912,7 @@
   "Raphael Haeberle": [
     {
       "authIdHal_s": "raphael-haeberle",
-      "authIdHal_i": "0",
+      "authIdHal_i": "1480608",
       "labStructName_s": "Institut Pluridisciplinaire Hubert Curien",
       "labStructId_i": "93777"
     }
@@ -4020,7 +4014,7 @@
   "Guillaume Bourgatte": [
     {
       "authIdHal_s": "guillaume-bourgatte",
-      "authIdHal_i": "0",
+      "authIdHal_i": "1711402",
       "labStructName_s": "Institut Pluridisciplinaire Hubert Curien",
       "labStructId_i": "93777"
     }
@@ -4203,12 +4197,6 @@
     {
       "authIdHal_s": "nathalie-lameta",
       "authIdHal_i": "1218408",
-      "labStructName_s": "Laboratoire « Lieux, Identités, eSpaces, Activités » (UMR CNRS 6240 LISA)",
-      "labStructId_i": "96484"
-    },
-    {
-      "authIdHal_s": "nathalie-lameta",
-      "authIdHal_i": "1218408",
       "labStructName_s": "Università di Corsica Pasquale Paoli [Université de Corse Pascal Paoli]",
       "labStructId_i": "1047963"
     }
@@ -4377,12 +4365,6 @@
       "authIdHal_i": "751348",
       "labStructName_s": "Val de Loire Recherche en Management",
       "labStructId_i": "190457"
-    },
-    {
-      "authIdHal_s": "typhaine-lebègue",
-      "authIdHal_i": "751348",
-      "labStructName_s": "Institut d'Administration des Entreprises (IAE) - Tours Val de Loire",
-      "labStructId_i": "301568"
     }
   ],
   "Julien Schmitt": [
@@ -4849,8 +4831,8 @@
     {
       "authIdHal_s": "emmanuel-abord-de-chatillon",
       "authIdHal_i": "1366065",
-      "labStructName_s": "Université Grenoble Alpes - Institut d'Administration des Entreprises",
-      "labStructId_i": "127817"
+      "labStructName_s": "Centre d'études et de recherches appliquées à la gestion",
+      "labStructId_i": "1043181"
     }
   ],
   "Brigitte Muller": [
@@ -7611,8 +7593,26 @@
     {
       "authIdHal_s": "marie-christine-lichtlé",
       "authIdHal_i": "753771",
+      "labStructName_s": "Montpellier Research in Management - Marketing",
+      "labStructId_i": "1654648"
+    },
+    {
+      "authIdHal_s": "marie-christine-lichtlé",
+      "authIdHal_i": "753771",
       "labStructName_s": "Montpellier Research in Management",
       "labStructId_i": "1087123"
+    },
+    {
+      "authIdHal_s": "marie-christine-lichtlé",
+      "authIdHal_i": "753771",
+      "labStructName_s": "Université de Montpellier",
+      "labStructId_i": "1100589"
+    },
+    {
+      "authIdHal_s": "marie-christine-lichtlé",
+      "authIdHal_i": "753771",
+      "labStructName_s": "Montpellier Research in Management",
+      "labStructId_i": "117385"
     }
   ],
   "Nathalie Fleck": [
@@ -8655,6 +8655,2016 @@
       "authIdHal_i": "1656214",
       "labStructName_s": "Leuphana University of Lüneburg",
       "labStructId_i": "332949"
+    }
+  ],
+  "Stéphane Goria": [
+    {
+      "authIdHal_s": "stéphane-goria",
+      "authIdHal_i": "740890",
+      "labStructName_s": "Centre de Recherche sur les Médiations",
+      "labStructId_i": "226789"
+    },
+    {
+      "authIdHal_s": "stéphane-goria",
+      "authIdHal_i": "740890",
+      "labStructName_s": "SITE",
+      "labStructId_i": "2493"
+    }
+  ],
+  "Muriel Prévot-Carpentier": [
+    {
+      "authIdHal_s": "muriel-prévot-carpentier",
+      "authIdHal_i": "176545",
+      "labStructName_s": "Université Paris 8 - UFR de psychologie",
+      "labStructId_i": "407060"
+    },
+    {
+      "authIdHal_s": "muriel-prévot-carpentier",
+      "authIdHal_i": "176545",
+      "labStructName_s": "Laboratoire Paragraphe",
+      "labStructId_i": "1003467"
+    },
+    {
+      "authIdHal_s": "muriel-prévot-carpentier",
+      "authIdHal_i": "176545",
+      "labStructName_s": "Conception, Création, Compétences, Usages",
+      "labStructId_i": "1003468"
+    },
+    {
+      "authIdHal_s": "muriel-prévot-carpentier",
+      "authIdHal_i": "176545",
+      "labStructName_s": "Sociologie, philosophie et anthropologie politiques",
+      "labStructId_i": "118169"
+    },
+    {
+      "authIdHal_s": "muriel-prévot-carpentier",
+      "authIdHal_i": "176545",
+      "labStructName_s": "Centre d'EPistémologie et d'ERgologie Comparatives",
+      "labStructId_i": "194536"
+    },
+    {
+      "authIdHal_s": "muriel-prévot-carpentier",
+      "authIdHal_i": "176545",
+      "labStructName_s": "Centre de recherche sur le travail et le développement",
+      "labStructId_i": "184091"
+    },
+    {
+      "authIdHal_s": "muriel-prévot-carpentier",
+      "authIdHal_i": "176545",
+      "labStructName_s": "Laboratoire Paragraphe",
+      "labStructId_i": "39850"
+    }
+  ],
+  "Audrey Knauf": [
+    {
+      "authIdHal_s": "audrey-knauf",
+      "authIdHal_i": "740916",
+      "labStructName_s": "SITE",
+      "labStructId_i": "2493"
+    },
+    {
+      "authIdHal_s": "audrey-knauf",
+      "authIdHal_i": "740916",
+      "labStructName_s": "Centre de Recherche sur les Médiations",
+      "labStructId_i": "226789"
+    },
+    {
+      "authIdHal_s": "audrey-knauf",
+      "authIdHal_i": "740916",
+      "labStructName_s": "Knowledge Information and Web Intelligence",
+      "labStructId_i": "206039"
+    }
+  ],
+  "Amos David": [
+    {
+      "authIdHal_s": "amos-david",
+      "authIdHal_i": "178692",
+      "labStructName_s": "SITE",
+      "labStructId_i": "2493"
+    }
+  ],
+  "Philippe Geffroy": [
+    {
+      "authIdHal_s": "philippe-geffroy",
+      "authIdHal_i": "0",
+      "labStructName_s": "Compagnie Européenne d'Intelligence Stratégique",
+      "labStructId_i": "47492"
+    },
+    {
+      "authIdHal_s": "philippe-geffroy",
+      "authIdHal_i": "0",
+      "labStructName_s": "Pôle Intelligence Economique Territoriale",
+      "labStructId_i": "10576"
+    }
+  ],
+  "Gaël Leboeuf": [
+    {
+      "authIdHal_s": "gaël-leboeuf",
+      "authIdHal_i": "1183396",
+      "labStructName_s": "COnception de l'ACTIon en Situation",
+      "labStructId_i": "88676"
+    },
+    {
+      "authIdHal_s": "gaël-leboeuf",
+      "authIdHal_i": "1183396",
+      "labStructName_s": "Centre d'Études et de Recherche en Gestion d'Aix-Marseille",
+      "labStructId_i": "108098"
+    },
+    {
+      "authIdHal_s": "gaël-leboeuf",
+      "authIdHal_i": "1183396",
+      "labStructName_s": "Faculté d’Économie et de Gestion (FEG), AMU",
+      "labStructId_i": "1084714"
+    },
+    {
+      "authIdHal_s": "gaël-leboeuf",
+      "authIdHal_i": "1682036",
+      "labStructName_s": "Lille School of Management Research Center - ULR 4112",
+      "labStructId_i": "109040"
+    }
+  ],
+  "Massimiliano Nicoli": [
+    {
+      "authIdHal_s": "massimiliano-nicoli",
+      "authIdHal_i": "0",
+      "labStructName_s": "Sociologie, philosophie et anthropologie politiques",
+      "labStructId_i": "118169"
+    }
+  ],
+  "Ibrahim Jaloud Lailaba Maiga": [
+    {
+      "authIdHal_s": "ibrahim-jaloud-lailaba-maiga",
+      "authIdHal_i": "1370129",
+      "labStructName_s": "Centre de Recherche sur les Médiations",
+      "labStructId_i": "226789"
+    }
+  ],
+  "Françoise Decortis": [
+    {
+      "authIdHal_s": "françoise-decortis",
+      "authIdHal_i": "1246448",
+      "labStructName_s": "Laboratoire Paragraphe",
+      "labStructId_i": "1003467"
+    },
+    {
+      "authIdHal_s": "françoise-decortis",
+      "authIdHal_i": "1246448",
+      "labStructName_s": "Conception, Création, Compétences, Usages",
+      "labStructId_i": "1003468"
+    },
+    {
+      "authIdHal_s": "françoise-decortis",
+      "authIdHal_i": "1246448",
+      "labStructName_s": "Université Paris 8 - UFR de psychologie",
+      "labStructId_i": "407060"
+    }
+  ],
+  "Céline Frochot": [
+    {
+      "authIdHal_s": "céline-frochot",
+      "authIdHal_i": "17784",
+      "labStructName_s": "Laboratoire Réactions et Génie des Procédés",
+      "labStructId_i": "211875"
+    }
+  ],
+  "Cathy Toupin": [
+    {
+      "authIdHal_s": "cathy-toupin",
+      "authIdHal_i": "1261637",
+      "labStructName_s": "Laboratoire Paragraphe",
+      "labStructId_i": "1003467"
+    },
+    {
+      "authIdHal_s": "cathy-toupin",
+      "authIdHal_i": "1261637",
+      "labStructName_s": "Université Paris 8",
+      "labStructId_i": "11141"
+    }
+  ],
+  "Juliette Landon": [
+    {
+      "authIdHal_s": "juliette-landon",
+      "authIdHal_i": "0",
+      "labStructName_s": "Centre de Recherche sur les Médiations",
+      "labStructId_i": "226789"
+    }
+  ],
+  "Pauline Thévenot": [
+    {
+      "authIdHal_s": "pauline-thévenot",
+      "authIdHal_i": "0",
+      "labStructName_s": "Centre de Recherche sur les Médiations",
+      "labStructId_i": "226789"
+    }
+  ],
+  "Gaëtan Bourmaud": [
+    {
+      "authIdHal_s": "gaëtan-bourmaud",
+      "authIdHal_i": "1247457",
+      "labStructName_s": "Laboratoire Paragraphe",
+      "labStructId_i": "1003467"
+    }
+  ],
+  "Anne de Rugy": [
+    {
+      "authIdHal_s": "anne-de-rugy",
+      "authIdHal_i": "1512464",
+      "labStructName_s": "Laboratoire Interdisciplinaire d'étude du Politique Hannah Arendt Paris-Est",
+      "labStructId_i": "1004417"
+    },
+    {
+      "authIdHal_s": "anne-de-rugy",
+      "authIdHal_i": "1512464",
+      "labStructName_s": "Université Paris-Est Créteil Val-de-Marne - Paris 12",
+      "labStructId_i": "420786"
+    }
+  ],
+  "Philippe Arnoux": [
+    {
+      "authIdHal_s": "philippe-arnoux",
+      "authIdHal_i": "10058",
+      "labStructName_s": "Laboratoire Réactions et Génie des Procédés",
+      "labStructId_i": "211875"
+    }
+  ],
+  "Oussama Annad": [
+    {
+      "authIdHal_s": "oussama-annad",
+      "authIdHal_i": "0",
+      "labStructName_s": "Géologie de l'Ingénieur et Planétologie, FSTGAT, Alger,",
+      "labStructId_i": "423059"
+    }
+  ],
+  "Leïla Boudra": [
+    {
+      "authIdHal_s": "leïla-boudra",
+      "authIdHal_i": "3030",
+      "labStructName_s": "Laboratoire Paragraphe",
+      "labStructId_i": "1003467"
+    },
+    {
+      "authIdHal_s": "leïla-boudra",
+      "authIdHal_i": "3030",
+      "labStructName_s": "Université Paris 8",
+      "labStructId_i": "11141"
+    },
+    {
+      "authIdHal_s": "leïla-boudra",
+      "authIdHal_i": "3030",
+      "labStructName_s": "Environnement, Ville, Société",
+      "labStructId_i": "145345"
+    }
+  ],
+  "Laurent Di Filippo": [
+    {
+      "authIdHal_s": "laurent-di-filippo",
+      "authIdHal_i": "12797",
+      "labStructName_s": "Centre de Recherche sur les Médiations",
+      "labStructId_i": "226789"
+    }
+  ],
+  "Philippe Dumas": [
+    {
+      "authIdHal_s": "philippe-dumas",
+      "authIdHal_i": "3296",
+      "labStructName_s": "Laboratoire Information, Milieux, Médias, Médiations - EA 3820",
+      "labStructId_i": "6198"
+    }
+  ],
+  "Pei Liu": [
+    {
+      "authIdHal_s": "pei-liu",
+      "authIdHal_i": "852802",
+      "labStructName_s": "Laboratoire Information, Milieux, Médias, Médiations - EA 3820",
+      "labStructId_i": "6198"
+    }
+  ],
+  "Eric Boutin": [
+    {
+      "authIdHal_s": "eric-boutin",
+      "authIdHal_i": "752347",
+      "labStructName_s": "Laboratoire Information, Milieux, Médias, Médiations - EA 3820",
+      "labStructId_i": "6198"
+    }
+  ],
+  "Isabelle Franchistéguy": [
+    {
+      "authIdHal_s": "isabelle-franchistéguy",
+      "authIdHal_i": "171672",
+      "labStructName_s": "Laboratoire de Recherche en Management",
+      "labStructId_i": "457146"
+    }
+  ],
+  "Luca Paltrinieri": [
+    {
+      "authIdHal_s": "luca-paltrinieri",
+      "authIdHal_i": "0",
+      "labStructName_s": "Centre Atlantique de Philosophie",
+      "labStructId_i": "491736"
+    },
+    {
+      "authIdHal_s": "luca-paltrinieri",
+      "authIdHal_i": "1025428",
+      "labStructName_s": "Centre Atlantique de Philosophie",
+      "labStructId_i": "1088621"
+    },
+    {
+      "authIdHal_s": "luca-paltrinieri",
+      "authIdHal_i": "1025428",
+      "labStructName_s": "Centre Atlantique de Philosophie",
+      "labStructId_i": "491736"
+    }
+  ],
+  "Serge Mordon": [
+    {
+      "authIdHal_s": "serge-mordon",
+      "authIdHal_i": "903899",
+      "labStructName_s": "Thérapies Assistées par Lasers et Immunothérapies pour l'Oncologie - U 1189",
+      "labStructId_i": "489340"
+    }
+  ],
+  "Maëlezig Bigi": [
+    {
+      "authIdHal_s": "maëlezig-bigi",
+      "authIdHal_i": "1515385",
+      "labStructName_s": "Laboratoire interdisciplinaire pour la sociologie économique",
+      "labStructId_i": "172735"
+    },
+    {
+      "authIdHal_s": "maëlezig-bigi",
+      "authIdHal_i": "1515385",
+      "labStructName_s": "Conservatoire National des Arts et Métiers [Cnam]",
+      "labStructId_i": "300351"
+    },
+    {
+      "authIdHal_s": "maëlezig-bigi",
+      "authIdHal_i": "1515385",
+      "labStructName_s": "Centre d'études de l'emploi et du travail",
+      "labStructId_i": "480325"
+    }
+  ],
+  "Stéphane Chaudiron": [
+    {
+      "authIdHal_s": "stéphane-chaudiron",
+      "authIdHal_i": "7763",
+      "labStructName_s": "Groupe d'Études et de Recherche Interdisciplinaire en Information et COmmunication - ULR 4073",
+      "labStructId_i": "39707"
+    }
+  ],
+  "Abderrahmane Bendaoud": [
+    {
+      "authIdHal_s": "abderrahmane-bendaoud",
+      "authIdHal_i": "0",
+      "labStructName_s": "Géologie de l'Ingénieur et Planétologie, FSTGAT, Alger,",
+      "labStructId_i": "423059"
+    }
+  ],
+  "Sandra Nogry": [
+    {
+      "authIdHal_s": "sandra-nogry",
+      "authIdHal_i": "0",
+      "labStructName_s": "CY Cergy Paris Université",
+      "labStructId_i": "1003413"
+    },
+    {
+      "authIdHal_s": "sandra-nogry",
+      "authIdHal_i": "0",
+      "labStructName_s": "Laboratoire Paragraphe",
+      "labStructId_i": "1003467"
+    },
+    {
+      "authIdHal_s": "sandra-nogry",
+      "authIdHal_i": "1130653",
+      "labStructName_s": "CY Cergy Paris Université",
+      "labStructId_i": "1003413"
+    },
+    {
+      "authIdHal_s": "sandra-nogry",
+      "authIdHal_i": "1130653",
+      "labStructName_s": "Laboratoire Paragraphe",
+      "labStructId_i": "1003467"
+    }
+  ],
+  "Rémi Cayatte": [
+    {
+      "authIdHal_s": "rémi-cayatte",
+      "authIdHal_i": "736474",
+      "labStructName_s": "Centre d'Etude et de Recherche Travail Organisation Pouvoir",
+      "labStructId_i": "560"
+    }
+  ],
+  "Pierre Althuser": [
+    {
+      "authIdHal_s": "pierre-althuser",
+      "authIdHal_i": "0",
+      "labStructName_s": "Laboratoire Réactions et Génie des Procédés",
+      "labStructId_i": "211875"
+    }
+  ],
+  "Cléo Boninsegna": [
+    {
+      "authIdHal_s": "cléo-boninsegna",
+      "authIdHal_i": "0",
+      "labStructName_s": "Centre de Recherche sur les Médiations",
+      "labStructId_i": "226789"
+    },
+    {
+      "authIdHal_s": "cléo-boninsegna",
+      "authIdHal_i": "0",
+      "labStructName_s": "Université de Lorraine",
+      "labStructId_i": "413289"
+    },
+    {
+      "authIdHal_s": "cléo-boninsegna",
+      "authIdHal_i": "1286505",
+      "labStructName_s": "Université de Lorraine",
+      "labStructId_i": "413289"
+    }
+  ],
+  "Zahraa Youssef": [
+    {
+      "authIdHal_s": "zahraa-youssef",
+      "authIdHal_i": "0",
+      "labStructName_s": "Laboratoire Réactions et Génie des Procédés",
+      "labStructId_i": "211875"
+    }
+  ],
+  "Vincent Thomas": [
+    {
+      "authIdHal_s": "vincent-thomas",
+      "authIdHal_i": "16368",
+      "labStructName_s": "Lifelong Autonomy and interaction skills for Robots in a Sensing ENvironment",
+      "labStructId_i": "415996"
+    }
+  ],
+  "Babajide Afolabi": [
+    {
+      "authIdHal_s": "babajide-afolabi",
+      "authIdHal_i": "830544",
+      "labStructName_s": "SITE",
+      "labStructId_i": "2493"
+    },
+    {
+      "authIdHal_s": "babajide-afolabi",
+      "authIdHal_i": "843121",
+      "labStructName_s": "SITE",
+      "labStructId_i": "2493"
+    }
+  ],
+  "Charlotte Collet": [
+    {
+      "authIdHal_s": "charlotte-collet",
+      "authIdHal_i": "1218426",
+      "labStructName_s": "Nancyclotep- Experimental Imaging Platform = Plate-forme d'imagerie moléculaire",
+      "labStructId_i": "232997"
+    }
+  ],
+  "Valérie Juan-Hureaux": [
+    {
+      "authIdHal_s": "valérie-juan-hureaux",
+      "authIdHal_i": "0",
+      "labStructName_s": "Centre de Recherche en Automatique de Nancy",
+      "labStructId_i": "185180"
+    }
+  ],
+  "Benjamin Le Pendeven": [
+    {
+      "authIdHal_s": "benjamin-le-pendeven",
+      "authIdHal_i": "1098835",
+      "labStructName_s": "Audencia Business School",
+      "labStructId_i": "456031"
+    }
+  ],
+  "Delphine Buzy-Christmann": [
+    {
+      "authIdHal_s": "delphine-buzy-christmann",
+      "authIdHal_i": "0",
+      "labStructName_s": "Centre de Recherche sur les Médiations",
+      "labStructId_i": "226789"
+    },
+    {
+      "authIdHal_s": "delphine-buzy-christmann",
+      "authIdHal_i": "790839",
+      "labStructName_s": "Centre de Recherche sur les Médiations",
+      "labStructId_i": "226789"
+    }
+  ],
+  "Alexis Cukier": [
+    {
+      "authIdHal_s": "alexis-cukier",
+      "authIdHal_i": "1545435",
+      "labStructName_s": "Métaphysique allemande et philosophie pratique [UR 14148]",
+      "labStructId_i": "1083600"
+    },
+    {
+      "authIdHal_s": "alexis-cukier",
+      "authIdHal_i": "1545435",
+      "labStructName_s": "Institut universitaire de France",
+      "labStructId_i": "56663"
+    }
+  ],
+  "Laurence Bergugnat": [
+    {
+      "authIdHal_s": "laurence-bergugnat",
+      "authIdHal_i": "1116899",
+      "labStructName_s": "Laboratoire Cultures, Éducation, Sociétés",
+      "labStructId_i": "100766"
+    },
+    {
+      "authIdHal_s": "laurence-bergugnat",
+      "authIdHal_i": "1116899",
+      "labStructName_s": "Université de Bordeaux",
+      "labStructId_i": "259761"
+    }
+  ],
+  "C. Vicentini": [
+    {
+      "authIdHal_s": "c.-vicentini",
+      "authIdHal_i": "0",
+      "labStructName_s": "Thérapies Assistées par Lasers et Immunothérapies pour l'Oncologie - U 1189",
+      "labStructId_i": "489340"
+    }
+  ],
+  "C. Boninsegna": [
+    {
+      "authIdHal_s": "c.-boninsegna",
+      "authIdHal_i": "0",
+      "labStructName_s": "Université de Lorraine",
+      "labStructId_i": "413289"
+    }
+  ],
+  "J. Landon": [
+    {
+      "authIdHal_s": "j.-landon",
+      "authIdHal_i": "0",
+      "labStructName_s": "Université Nice Sophia Antipolis (1965 - 2019)",
+      "labStructId_i": "117617"
+    }
+  ],
+  "Françoise Lejeune": [
+    {
+      "authIdHal_s": "françoise-lejeune",
+      "authIdHal_i": "0",
+      "labStructName_s": "Centre de Recherche sur les Médiations",
+      "labStructId_i": "226789"
+    }
+  ],
+  "Jean-Claude Derniame": [
+    {
+      "authIdHal_s": "jean-claude-derniame",
+      "authIdHal_i": "832685",
+      "labStructName_s": "Laboratoire Lorrain de Recherche en Informatique et ses Applications",
+      "labStructId_i": "206040"
+    }
+  ],
+  "Valentine Anne": [
+    {
+      "authIdHal_s": "valentine-anne",
+      "authIdHal_i": "0",
+      "labStructName_s": "Hôpitaux Privés de Metz -  Hôpital Robert Schuman -UNEOS",
+      "labStructId_i": "550151"
+    }
+  ],
+  "Claire Vicentini": [
+    {
+      "authIdHal_s": "claire-vicentini",
+      "authIdHal_i": "0",
+      "labStructName_s": "Service de chirurgie générale et endocrinienne [CHU Lille]",
+      "labStructId_i": "127361"
+    },
+    {
+      "authIdHal_s": "claire-vicentini",
+      "authIdHal_i": "0",
+      "labStructName_s": "Thérapies Assistées par Lasers et Immunothérapies pour l'Oncologie - U 1189",
+      "labStructId_i": "489340"
+    }
+  ],
+  "Thibault Roques-Carmes": [
+    {
+      "authIdHal_s": "thibault-roques-carmes",
+      "authIdHal_i": "832873",
+      "labStructName_s": "Laboratoire Réactions et Génie des Procédés",
+      "labStructId_i": "211875"
+    }
+  ],
+  "Noémie Thomas": [
+    {
+      "authIdHal_s": "noémie-thomas",
+      "authIdHal_i": "960799",
+      "labStructName_s": "Centre de Recherche en Automatique de Nancy",
+      "labStructId_i": "185180"
+    }
+  ],
+  "Sophie Pinel": [
+    {
+      "authIdHal_s": "sophie-pinel",
+      "authIdHal_i": "0",
+      "labStructName_s": "Centre de Recherche en Automatique de Nancy",
+      "labStructId_i": "185180"
+    }
+  ],
+  "Muriel Barberi-Heyob": [
+    {
+      "authIdHal_s": "muriel-barberi-heyob",
+      "authIdHal_i": "1082540",
+      "labStructName_s": "Centre de Recherche en Automatique de Nancy",
+      "labStructId_i": "185180"
+    }
+  ],
+  "C. Frochot": [
+    {
+      "authIdHal_s": "c.-frochot",
+      "authIdHal_i": "17784",
+      "labStructName_s": "Laboratoire Réactions et Génie des Procédés",
+      "labStructId_i": "211875"
+    }
+  ],
+  "Laurent Perilhon": [
+    {
+      "authIdHal_s": "laurent-perilhon",
+      "authIdHal_i": "1286506",
+      "labStructName_s": "Université de Lorraine",
+      "labStructId_i": "413289"
+    }
+  ],
+  "Maxime Raty": [
+    {
+      "authIdHal_s": "maxime-raty",
+      "authIdHal_i": "1286507",
+      "labStructName_s": "Université de Lorraine",
+      "labStructId_i": "413289"
+    }
+  ],
+  "Christine Eisenbeis": [
+    {
+      "authIdHal_s": "christine-eisenbeis",
+      "authIdHal_i": "833430",
+      "labStructName_s": "Laboratoire Interdisciplinaire des Sciences du Numérique",
+      "labStructId_i": "1061259"
+    },
+    {
+      "authIdHal_s": "christine-eisenbeis",
+      "authIdHal_i": "833430",
+      "labStructName_s": "Centre Inria de Saclay",
+      "labStructId_i": "118511"
+    },
+    {
+      "authIdHal_s": "christine-eisenbeis",
+      "authIdHal_i": "833430",
+      "labStructName_s": "Institut de Recherches de la FSU",
+      "labStructId_i": "547819"
+    }
+  ],
+  "Thierry Bastogne": [
+    {
+      "authIdHal_s": "thierry-bastogne",
+      "authIdHal_i": "929800",
+      "labStructName_s": "Centre de Recherche en Automatique de Nancy",
+      "labStructId_i": "185180"
+    }
+  ],
+  "Mathieu Achard": [
+    {
+      "authIdHal_s": "mathieu-achard",
+      "authIdHal_i": "12683",
+      "labStructName_s": "Laboratoire de Chimie Physique Macromoléculaire",
+      "labStructId_i": "439403"
+    }
+  ],
+  "Yves Schwartz": [
+    {
+      "authIdHal_s": "yves-schwartz",
+      "authIdHal_i": "957917",
+      "labStructName_s": "Centre d'EPistémologie et d'ERgologie Comparatives",
+      "labStructId_i": "194536"
+    }
+  ],
+  "Giacomo Boldrini": [
+    {
+      "authIdHal_s": "giacomo-boldrini",
+      "authIdHal_i": "0",
+      "labStructName_s": "Laboratoire Leprince-Ringuet",
+      "labStructId_i": "127"
+    }
+  ],
+  "Andrew Gilbert": [
+    {
+      "authIdHal_s": "andrew-gilbert",
+      "authIdHal_i": "0",
+      "labStructName_s": "Laboratoire Leprince-Ringuet",
+      "labStructId_i": "127"
+    }
+  ],
+  "Cécile Michel": [
+    {
+      "authIdHal_s": "cécile-michel",
+      "authIdHal_i": "0",
+      "labStructName_s": "Histoire et Archéologie du Sud-ouest Asiatique et de l’Égypte",
+      "labStructId_i": "1604244"
+    }
+  ],
+  "Olivier Leclerc": [
+    {
+      "authIdHal_s": "olivier-leclerc",
+      "authIdHal_i": "401",
+      "labStructName_s": "Centre de Recherches Critiques sur le Droit",
+      "labStructId_i": "3131"
+    },
+    {
+      "authIdHal_s": "olivier-leclerc",
+      "authIdHal_i": "401",
+      "labStructName_s": "Centre de Théorie et Analyse du Droit",
+      "labStructId_i": "1073271"
+    },
+    {
+      "authIdHal_s": "olivier-leclerc",
+      "authIdHal_i": "401",
+      "labStructName_s": "Institut de Recherche juridique sur l'Entreprise et les Relations Professionnelles",
+      "labStructId_i": "163501"
+    }
+  ],
+  "Jean-Marc Ferrandi": [
+    {
+      "authIdHal_s": "jean-marc-ferrandi",
+      "authIdHal_i": "1260506",
+      "labStructName_s": "École nationale vétérinaire, agroalimentaire et de l'alimentation Nantes-Atlantique",
+      "labStructId_i": "302936"
+    },
+    {
+      "authIdHal_s": "jean-marc-ferrandi",
+      "authIdHal_i": "1260506",
+      "labStructName_s": "Laboratoire d'économie et de management de Nantes Atlantique",
+      "labStructId_i": "1088598"
+    },
+    {
+      "authIdHal_s": "jean-marc-ferrandi",
+      "authIdHal_i": "1260506",
+      "labStructName_s": "Laboratoire d'économie et de management de Nantes Atlantique",
+      "labStructId_i": "95496"
+    },
+    {
+      "authIdHal_s": "jean-marc-ferrandi",
+      "authIdHal_i": "1260506",
+      "labStructName_s": "Laboratoire d'Economie et de Gestion",
+      "labStructId_i": "607"
+    },
+    {
+      "authIdHal_s": "jean-marc-ferrandi",
+      "authIdHal_i": "1260506",
+      "labStructName_s": "LARGECIA Laboratoire de Recherche en Gestion et Economie des Industries Alimentaires",
+      "labStructId_i": "490080"
+    }
+  ],
+  "Laurie Marrauld": [
+    {
+      "authIdHal_s": "laurie-marrauld",
+      "authIdHal_i": "751152",
+      "labStructName_s": "École des Hautes Études en Santé Publique",
+      "labStructId_i": "301986"
+    },
+    {
+      "authIdHal_s": "laurie-marrauld",
+      "authIdHal_i": "751152",
+      "labStructName_s": "Institut du Management",
+      "labStructId_i": "460326"
+    },
+    {
+      "authIdHal_s": "laurie-marrauld",
+      "authIdHal_i": "751152",
+      "labStructName_s": "Arènes: politique, santé publique, environnement, médias",
+      "labStructId_i": "2577"
+    },
+    {
+      "authIdHal_s": "laurie-marrauld",
+      "authIdHal_i": "751152",
+      "labStructName_s": "Recherche sur les services et le management en santé",
+      "labStructId_i": "1084052"
+    },
+    {
+      "authIdHal_s": "laurie-marrauld",
+      "authIdHal_i": "751152",
+      "labStructName_s": "Université de Rennes",
+      "labStructId_i": "105160"
+    },
+    {
+      "authIdHal_s": "laurie-marrauld",
+      "authIdHal_i": "751152",
+      "labStructName_s": "EA Management des Organisations de Santé",
+      "labStructId_i": "407506"
+    }
+  ],
+  "Jean-Michel Moutot": [
+    {
+      "authIdHal_s": "jean-michel-moutot",
+      "authIdHal_i": "4755",
+      "labStructName_s": "Audencia Business School",
+      "labStructId_i": "456031"
+    }
+  ],
+  "Loick Menvielle": [
+    {
+      "authIdHal_s": "loick-menvielle",
+      "authIdHal_i": "0",
+      "labStructName_s": "Groupe de Recherche en Management - EA 4711",
+      "labStructId_i": "520677"
+    },
+    {
+      "authIdHal_s": "loick-menvielle",
+      "authIdHal_i": "0",
+      "labStructName_s": "EDHEC Business School",
+      "labStructId_i": "301965"
+    },
+    {
+      "authIdHal_s": "loick-menvielle",
+      "authIdHal_i": "1322660",
+      "labStructName_s": "EDHEC Business School",
+      "labStructId_i": "301965"
+    }
+  ],
+  "Yves Lichtenberger": [
+    {
+      "authIdHal_s": "yves-lichtenberger",
+      "authIdHal_i": "1032024",
+      "labStructName_s": "Technique Innovation et Organisation (TIO)",
+      "labStructId_i": "394294"
+    }
+  ],
+  "Houyam Boudaouine": [
+    {
+      "authIdHal_s": "houyam-boudaouine",
+      "authIdHal_i": "1199449",
+      "labStructName_s": "Management et Pratiques Responsables",
+      "labStructId_i": "1654634"
+    },
+    {
+      "authIdHal_s": "houyam-boudaouine",
+      "authIdHal_i": "1199449",
+      "labStructName_s": "Montpellier Research in Management - Ressources Humaines",
+      "labStructId_i": "1654658"
+    }
+  ],
+  "Denis Hudrisier": [
+    {
+      "authIdHal_s": "denis-hudrisier",
+      "authIdHal_i": "0",
+      "labStructName_s": "Institut de pharmacologie et de biologie structurale",
+      "labStructId_i": "1612989"
+    }
+  ],
+  "Brigitte Lion": [
+    {
+      "authIdHal_s": "brigitte-lion",
+      "authIdHal_i": "182975",
+      "labStructName_s": "Archéologies et Sciences de l'Antiquité",
+      "labStructId_i": "1003"
+    }
+  ],
+  "Olivier Neyrolles": [
+    {
+      "authIdHal_s": "olivier-neyrolles",
+      "authIdHal_i": "178826",
+      "labStructName_s": "Institut de pharmacologie et de biologie structurale",
+      "labStructId_i": "583"
+    }
+  ],
+  "V. Plichon": [
+    {
+      "authIdHal_s": "v.-plichon",
+      "authIdHal_i": "752764",
+      "labStructName_s": "Val de Loire Recherche en Management",
+      "labStructId_i": "190457"
+    }
+  ],
+  "Leyla Jaoued-Abassi": [
+    {
+      "authIdHal_s": "leyla-jaoued-abassi",
+      "authIdHal_i": "15027",
+      "labStructName_s": "Institut de Recherche en Gestion",
+      "labStructId_i": "1004418"
+    }
+  ],
+  "Julie Klein": [
+    {
+      "authIdHal_s": "julie-klein",
+      "authIdHal_i": "901205",
+      "labStructName_s": "Institut des Maladies Métaboliques et Cardiovasculaires",
+      "labStructId_i": "139749"
+    }
+  ],
+  "Bérangère Brial": [
+    {
+      "authIdHal_s": "bérangère-brial",
+      "authIdHal_i": "7105",
+      "labStructName_s": "Institut de Recherche en Gestion",
+      "labStructId_i": "57129"
+    }
+  ],
+  "Cécile Malnou": [
+    {
+      "authIdHal_s": "cécile-malnou",
+      "authIdHal_i": "0",
+      "labStructName_s": "Institut Toulousain des Maladies Infectieuses et Inflammatoires",
+      "labStructId_i": "1612990"
+    }
+  ],
+  "Isabelle Maridonneau-Parini": [
+    {
+      "authIdHal_s": "isabelle-maridonneau-parini",
+      "authIdHal_i": "946453",
+      "labStructName_s": "Institut de pharmacologie et de biologie structurale",
+      "labStructId_i": "583"
+    }
+  ],
+  "Michel Capron": [
+    {
+      "authIdHal_s": "michel-capron",
+      "authIdHal_i": "6741",
+      "labStructName_s": "Institut de Recherche en Gestion",
+      "labStructId_i": "57129"
+    },
+    {
+      "authIdHal_s": "michel-capron",
+      "authIdHal_i": "6741",
+      "labStructName_s": "Institut de Recherche en Gestion",
+      "labStructId_i": "1004418"
+    }
+  ],
+  "Estelle Espinos": [
+    {
+      "authIdHal_s": "estelle-espinos",
+      "authIdHal_i": "1178064",
+      "labStructName_s": "Communauté d'universités et établissements de Toulouse",
+      "labStructId_i": "443875"
+    },
+    {
+      "authIdHal_s": "estelle-espinos",
+      "authIdHal_i": "1178064",
+      "labStructName_s": "Centre de Recherches en Cancérologie de Toulouse",
+      "labStructId_i": "511697"
+    }
+  ],
+  "Jean-Yves Ottmann": [
+    {
+      "authIdHal_s": "jean-yves-ottmann",
+      "authIdHal_i": "1674843",
+      "labStructName_s": "Dauphine Recherches en Management",
+      "labStructId_i": "1032"
+    }
+  ],
+  "Françoise Quairel": [
+    {
+      "authIdHal_s": "françoise-quairel",
+      "authIdHal_i": "839837",
+      "labStructName_s": "Dauphine Recherches en Management",
+      "labStructId_i": "1032"
+    }
+  ],
+  "Louis Vuarin": [
+    {
+      "authIdHal_s": "louis-vuarin",
+      "authIdHal_i": "0",
+      "labStructName_s": "École de Management de Normandie = EM Normandie Business School",
+      "labStructId_i": "301735"
+    }
+  ],
+  "Arnaud Labrousse": [
+    {
+      "authIdHal_s": "arnaud-labrousse",
+      "authIdHal_i": "0",
+      "labStructName_s": "Institut de pharmacologie et de biologie structurale",
+      "labStructId_i": "583"
+    }
+  ],
+  "Mylene Hardy": [
+    {
+      "authIdHal_s": "mylene-hardy",
+      "authIdHal_i": "1065873",
+      "labStructName_s": "Dispositifs d'Information et de Communication à l'Ère du Numérique - Paris Île-de-France",
+      "labStructId_i": "107272"
+    },
+    {
+      "authIdHal_s": "mylene-hardy",
+      "authIdHal_i": "1065873",
+      "labStructName_s": "Pluralité des langues et des Identités : Didactique, Acquisition, Médiations",
+      "labStructId_i": "222926"
+    },
+    {
+      "authIdHal_s": "mylene-hardy",
+      "authIdHal_i": "1065873",
+      "labStructName_s": "Institut National des Langues et Civilisations Orientales",
+      "labStructId_i": "300064"
+    }
+  ],
+  "Cléo Collomb": [
+    {
+      "authIdHal_s": "cléo-collomb",
+      "authIdHal_i": "974516",
+      "labStructName_s": "Université Paris-Saclay",
+      "labStructId_i": "419361"
+    }
+  ],
+  "Sophie Dominique": [
+    {
+      "authIdHal_s": "sophie-dominique",
+      "authIdHal_i": "0",
+      "labStructName_s": "Statistique, Sensométrie et Chimiométrie",
+      "labStructId_i": "1066619"
+    },
+    {
+      "authIdHal_s": "sophie-dominique",
+      "authIdHal_i": "0",
+      "labStructName_s": "Lumivero, XLSTAT",
+      "labStructId_i": "1239019"
+    },
+    {
+      "authIdHal_s": "sophie-dominique",
+      "authIdHal_i": "0",
+      "labStructName_s": "École nationale vétérinaire, agroalimentaire et de l'alimentation Nantes-Atlantique",
+      "labStructId_i": "302936"
+    }
+  ],
+  "Nadine Tournois": [
+    {
+      "authIdHal_s": "nadine-tournois",
+      "authIdHal_i": "1043492",
+      "labStructName_s": "Groupe de Recherche en Management - EA 4711",
+      "labStructId_i": "520677"
+    }
+  ],
+  "Fabien Llobell": [
+    {
+      "authIdHal_s": "fabien-llobell",
+      "authIdHal_i": "0",
+      "labStructName_s": "Lumivero, XLSTAT",
+      "labStructId_i": "1239019"
+    }
+  ],
+  "Valérie Fernandez": [
+    {
+      "authIdHal_s": "valérie-fernandez",
+      "authIdHal_i": "736694",
+      "labStructName_s": "Département Sciences Economiques et Sociales",
+      "labStructId_i": "554515"
+    },
+    {
+      "authIdHal_s": "valérie-fernandez",
+      "authIdHal_i": "736694",
+      "labStructName_s": "Economie Gestion",
+      "labStructId_i": "554666"
+    }
+  ],
+  "Patrice Cottet": [
+    {
+      "authIdHal_s": "patrice-cottet",
+      "authIdHal_i": "185040",
+      "labStructName_s": "Recherches en Économie Gestion AgroRessources Durabilité Santé- EA 6292",
+      "labStructId_i": "451480"
+    },
+    {
+      "authIdHal_s": "patrice-cottet",
+      "authIdHal_i": "185040",
+      "labStructName_s": "Université de Reims Champagne-Ardenne",
+      "labStructId_i": "7569"
+    }
+  ],
+  "Bénédicte Buffin-Meyer": [
+    {
+      "authIdHal_s": "bénédicte-buffin-meyer",
+      "authIdHal_i": "870798",
+      "labStructName_s": "Institut des Maladies Métaboliques et Casdiovasculaires",
+      "labStructId_i": "1612862"
+    }
+  ],
+  "Mathieu Salvadore": [
+    {
+      "authIdHal_s": "mathieu-salvadore",
+      "authIdHal_i": "0",
+      "labStructName_s": "Groupe de Recherche en Management - EA 4711",
+      "labStructId_i": "190083"
+    }
+  ],
+  "Béatrice Siadou-Martin": [
+    {
+      "authIdHal_s": "béatrice-siadou-martin",
+      "authIdHal_i": "1049830",
+      "labStructName_s": "Montpellier Research in Management - Marketing",
+      "labStructId_i": "1654648"
+    },
+    {
+      "authIdHal_s": "béatrice-siadou-martin",
+      "authIdHal_i": "1049830",
+      "labStructName_s": "Montpellier Research in Management",
+      "labStructId_i": "1100812"
+    }
+  ],
+  "Philippe Pailot": [
+    {
+      "authIdHal_s": "philippe-pailot",
+      "authIdHal_i": "0",
+      "labStructName_s": "Lille économie management - UMR 9221",
+      "labStructId_i": "413157"
+    },
+    {
+      "authIdHal_s": "philippe-pailot",
+      "authIdHal_i": "0",
+      "labStructName_s": "Lille University Management Lab - ULR 4999",
+      "labStructId_i": "1071874"
+    }
+  ],
+  "Elodie Pasquier": [
+    {
+      "authIdHal_s": "elodie-pasquier",
+      "authIdHal_i": "1121453",
+      "labStructName_s": "Direction de l'Evaluation des Risques",
+      "labStructId_i": "529263"
+    }
+  ],
+  "Christel Vérollet": [
+    {
+      "authIdHal_s": "christel-vérollet",
+      "authIdHal_i": "1082190",
+      "labStructName_s": "Institut de pharmacologie et de biologie structurale",
+      "labStructId_i": "583"
+    }
+  ],
+  "Bing Bai": [
+    {
+      "authIdHal_s": "bing-bai",
+      "authIdHal_i": "1643567",
+      "labStructName_s": "Montpellier Research in Management - Marketing",
+      "labStructId_i": "1654648"
+    }
+  ],
+  "Joost P. Schanstra": [
+    {
+      "authIdHal_s": "joost-p.-schanstra",
+      "authIdHal_i": "837350",
+      "labStructName_s": "Institut des Maladies Métaboliques et Cardiovasculaires",
+      "labStructId_i": "139749"
+    }
+  ],
+  "Cyrille Harpet": [
+    {
+      "authIdHal_s": "cyrille-harpet",
+      "authIdHal_i": "17925",
+      "labStructName_s": "Département des sciences en santé environnementale",
+      "labStructId_i": "1123920"
+    },
+    {
+      "authIdHal_s": "cyrille-harpet",
+      "authIdHal_i": "17925",
+      "labStructName_s": "Arènes: politique, santé publique, environnement, médias",
+      "labStructId_i": "2577"
+    },
+    {
+      "authIdHal_s": "cyrille-harpet",
+      "authIdHal_i": "17925",
+      "labStructName_s": "École des Hautes Études en Santé Publique",
+      "labStructId_i": "301986"
+    },
+    {
+      "authIdHal_s": "cyrille-harpet",
+      "authIdHal_i": "17925",
+      "labStructName_s": "Environnement, Ville, Société",
+      "labStructId_i": "145345"
+    },
+    {
+      "authIdHal_s": "cyrille-harpet",
+      "authIdHal_i": "17925",
+      "labStructName_s": "LabEx Intelligences des Mondes Urbains",
+      "labStructId_i": "480225"
+    }
+  ],
+  "Jérôme Nigou": [
+    {
+      "authIdHal_s": "jérôme-nigou",
+      "authIdHal_i": "1019666",
+      "labStructName_s": "Institut de pharmacologie et de biologie structurale",
+      "labStructId_i": "583"
+    }
+  ],
+  "Pierre Poinsignon": [
+    {
+      "authIdHal_s": "pierre-poinsignon",
+      "authIdHal_i": "0",
+      "labStructName_s": "Burgundy School of Business (BSB) - ESC Dijon-Bourgogne",
+      "labStructId_i": "336963"
+    },
+    {
+      "authIdHal_s": "pierre-poinsignon",
+      "authIdHal_i": "0",
+      "labStructName_s": "Centre de Recherche sur les Entreprises",
+      "labStructId_i": "487918"
+    }
+  ],
+  "Véronique Le Cabec": [
+    {
+      "authIdHal_s": "véronique-le-cabec",
+      "authIdHal_i": "1427357",
+      "labStructName_s": "Institut de pharmacologie et de biologie structurale",
+      "labStructId_i": "583"
+    }
+  ],
+  "Fabrizio Pariselli": [
+    {
+      "authIdHal_s": "fabrizio-pariselli",
+      "authIdHal_i": "1669393",
+      "labStructName_s": "Centre National de la Recherche Scientifique",
+      "labStructId_i": "441569"
+    }
+  ],
+  "Marie-Pierre Vaslet": [
+    {
+      "authIdHal_s": "marie-pierre-vaslet",
+      "authIdHal_i": "1321800",
+      "labStructName_s": "Val de Loire Recherche en Management",
+      "labStructId_i": "190457"
+    },
+    {
+      "authIdHal_s": "marie-pierre-vaslet",
+      "authIdHal_i": "1321800",
+      "labStructName_s": "Université de Tours",
+      "labStructId_i": "300298"
+    },
+    {
+      "authIdHal_s": "marie-pierre-vaslet",
+      "authIdHal_i": "1321800",
+      "labStructName_s": "Institut Universitaire de Technologie - Tours",
+      "labStructId_i": "429103"
+    }
+  ],
+  "Élodie Béthoux": [
+    {
+      "authIdHal_s": "élodie-béthoux",
+      "authIdHal_i": "1360505",
+      "labStructName_s": "École normale supérieure de Lyon",
+      "labStructId_i": "6818"
+    },
+    {
+      "authIdHal_s": "élodie-béthoux",
+      "authIdHal_i": "1360505",
+      "labStructName_s": "Centre Max Weber",
+      "labStructId_i": "136794"
+    }
+  ],
+  "Anne Mione": [
+    {
+      "authIdHal_s": "anne-mione",
+      "authIdHal_i": "171685",
+      "labStructName_s": "Montpellier Research in Management - Organisations",
+      "labStructId_i": "1654655"
+    }
+  ],
+  "Mohamed Hanafi": [
+    {
+      "authIdHal_s": "mohamed-hanafi",
+      "authIdHal_i": "1355266",
+      "labStructName_s": "Département Aliments, produits biosourcés et déchets - INRAE",
+      "labStructId_i": "1059271"
+    },
+    {
+      "authIdHal_s": "mohamed-hanafi",
+      "authIdHal_i": "1355266",
+      "labStructName_s": "Statistique, Sensométrie et Chimiométrie",
+      "labStructId_i": "1066619"
+    },
+    {
+      "authIdHal_s": "mohamed-hanafi",
+      "authIdHal_i": "1355266",
+      "labStructName_s": "École nationale vétérinaire, agroalimentaire et de l'alimentation Nantes-Atlantique",
+      "labStructId_i": "302936"
+    }
+  ],
+  "Florence Loose": [
+    {
+      "authIdHal_s": "florence-loose",
+      "authIdHal_i": "171801",
+      "labStructName_s": "Montpellier Research in Management - Ressources Humaines",
+      "labStructId_i": "1654658"
+    }
+  ],
+  "Thomas Blonski": [
+    {
+      "authIdHal_s": "thomas-blonski",
+      "authIdHal_i": "0",
+      "labStructName_s": "ICN Business School",
+      "labStructId_i": "462936"
+    }
+  ],
+  "Veronique Cariou": [
+    {
+      "authIdHal_s": "veronique-cariou",
+      "authIdHal_i": "1233613",
+      "labStructName_s": "Département Aliments, produits biosourcés et déchets - INRAE",
+      "labStructId_i": "1059271"
+    },
+    {
+      "authIdHal_s": "veronique-cariou",
+      "authIdHal_i": "1233613",
+      "labStructName_s": "Statistique, Sensométrie et Chimiométrie",
+      "labStructId_i": "1066619"
+    },
+    {
+      "authIdHal_s": "veronique-cariou",
+      "authIdHal_i": "1233613",
+      "labStructName_s": "École nationale vétérinaire, agroalimentaire et de l'alimentation Nantes-Atlantique",
+      "labStructId_i": "302936"
+    }
+  ],
+  "Félix Jelen": [
+    {
+      "authIdHal_s": "félix-jelen",
+      "authIdHal_i": "1379445",
+      "labStructName_s": "Normandie Innovation Marché Entreprise Consommation",
+      "labStructId_i": "1089335"
+    }
+  ],
+  "Daniel Gonzalez-Dunia": [
+    {
+      "authIdHal_s": "daniel-gonzalez-dunia",
+      "authIdHal_i": "180222",
+      "labStructName_s": "Centre de Physiopathologie Toulouse Purpan",
+      "labStructId_i": "2922"
+    }
+  ],
+  "Etienne Vergès": [
+    {
+      "authIdHal_s": "etienne-vergès",
+      "authIdHal_i": "173338",
+      "labStructName_s": "Centre de Recherches Juridiques",
+      "labStructId_i": "1043153"
+    }
+  ],
+  "Sandrine Charles": [
+    {
+      "authIdHal_s": "sandrine-charles",
+      "authIdHal_i": "1379894",
+      "labStructName_s": "Direction de l'Evaluation des Risques",
+      "labStructId_i": "529263"
+    }
+  ],
+  "Aline Waltzing": [
+    {
+      "authIdHal_s": "aline-waltzing",
+      "authIdHal_i": "1123121",
+      "labStructName_s": "Centre de sociologie des organisations (Sciences Po, CNRS)",
+      "labStructId_i": "1059"
+    },
+    {
+      "authIdHal_s": "aline-waltzing",
+      "authIdHal_i": "1123121",
+      "labStructName_s": "Adoc Mètis",
+      "labStructId_i": "1059633"
+    }
+  ],
+  "Valérie Pacquit": [
+    {
+      "authIdHal_s": "valérie-pacquit",
+      "authIdHal_i": "0",
+      "labStructName_s": "Laboratoire des Interactions Plantes Microbes Environnement",
+      "labStructId_i": "1001883"
+    }
+  ],
+  "Tony-Shina Desrosiers": [
+    {
+      "authIdHal_s": "tony-shina-desrosiers",
+      "authIdHal_i": "1402709",
+      "labStructName_s": "Centre Européen de Recherche en Economie Financière et Gestion des Entreprises",
+      "labStructId_i": "221899"
+    }
+  ],
+  "Laurent Deslandes": [
+    {
+      "authIdHal_s": "laurent-deslandes",
+      "authIdHal_i": "180390",
+      "labStructName_s": "Laboratoire des Interactions Plantes Microbes Environnement",
+      "labStructId_i": "1001883"
+    }
+  ],
+  "Justine Massu": [
+    {
+      "authIdHal_s": "justine-massu",
+      "authIdHal_i": "748070",
+      "labStructName_s": "Institut de Recherche en Gestion",
+      "labStructId_i": "1004418"
+    }
+  ],
+  "Charlène Martin": [
+    {
+      "authIdHal_s": "charlène-martin",
+      "authIdHal_i": "0",
+      "labStructName_s": "Institut Toulousain des Maladies Infectieuses et Inflammatoires",
+      "labStructId_i": "1612990"
+    }
+  ],
+  "Corinne Poroli": [
+    {
+      "authIdHal_s": "corinne-poroli",
+      "authIdHal_i": "0",
+      "labStructName_s": "SKEMA Business School",
+      "labStructId_i": "214127"
+    }
+  ],
+  "Fazal Haq": [
+    {
+      "authIdHal_s": "fazal-haq",
+      "authIdHal_i": "1278275",
+      "labStructName_s": "Institut de Biologie Intégrative de la Cellule",
+      "labStructId_i": "414518"
+    }
+  ],
+  "Alicia Camuel": [
+    {
+      "authIdHal_s": "alicia-camuel",
+      "authIdHal_i": "1417828",
+      "labStructName_s": "Plant Health Institute of Montpellier",
+      "labStructId_i": "1100829"
+    },
+    {
+      "authIdHal_s": "alicia-camuel",
+      "authIdHal_i": "1417828",
+      "labStructName_s": "Laboratoire des symbioses tropicales et méditerranéennes",
+      "labStructId_i": "1100831"
+    }
+  ],
+  "Eric Giraud": [
+    {
+      "authIdHal_s": "eric-giraud",
+      "authIdHal_i": "1168510",
+      "labStructName_s": "Plant Health Institute of Montpellier",
+      "labStructId_i": "1100829"
+    }
+  ],
+  "Mélanie Carcagno": [
+    {
+      "authIdHal_s": "mélanie-carcagno",
+      "authIdHal_i": "0",
+      "labStructName_s": "Laboratoire des Interactions Plantes Microbes Environnement",
+      "labStructId_i": "1001883"
+    }
+  ],
+  "Emmanuel Coëtard": [
+    {
+      "authIdHal_s": "emmanuel-coëtard",
+      "authIdHal_i": "1266888",
+      "labStructName_s": "Laboratoire d'économie et de management de Nantes Atlantique",
+      "labStructId_i": "1088598"
+    },
+    {
+      "authIdHal_s": "emmanuel-coëtard",
+      "authIdHal_i": "1266888",
+      "labStructName_s": "Institut de Recherche en Gestion",
+      "labStructId_i": "1004418"
+    }
+  ],
+  "Jean-Philippe Nau": [
+    {
+      "authIdHal_s": "jean-philippe-nau",
+      "authIdHal_i": "737991",
+      "labStructName_s": "Centre Européen de Recherche en Economie Financière et Gestion des Entreprises",
+      "labStructId_i": "221899"
+    }
+  ],
+  "Sébastien Knockaert": [
+    {
+      "authIdHal_s": "sébastien-knockaert",
+      "authIdHal_i": "752083",
+      "labStructName_s": "Institut de Recherche en Gestion",
+      "labStructId_i": "1004418"
+    },
+    {
+      "authIdHal_s": "sébastien-knockaert",
+      "authIdHal_i": "752083",
+      "labStructName_s": "Laboratoire Interdisciplinaire d'étude du Politique Hannah Arendt Paris-Est",
+      "labStructId_i": "1004417"
+    }
+  ],
+  "Jenny Paupert": [
+    {
+      "authIdHal_s": "jenny-paupert",
+      "authIdHal_i": "0",
+      "labStructName_s": "Geroscience and rejuvenation research center",
+      "labStructId_i": "1062050"
+    }
+  ],
+  "Hélène Martin": [
+    {
+      "authIdHal_s": "hélène-martin",
+      "authIdHal_i": "0",
+      "labStructName_s": "Institut Toulousain des Maladies Infectieuses et Inflammatoires",
+      "labStructId_i": "1612990"
+    }
+  ],
+  "P. Mergaert": [
+    {
+      "authIdHal_s": "p.-mergaert",
+      "authIdHal_i": "749107",
+      "labStructName_s": "Institut de Biologie Intégrative de la Cellule",
+      "labStructId_i": "414518"
+    }
+  ],
+  "Albin Teulet": [
+    {
+      "authIdHal_s": "albin-teulet",
+      "authIdHal_i": "1424971",
+      "labStructName_s": "Laboratoire des symbioses tropicales et méditerranéennes",
+      "labStructId_i": "1100831"
+    },
+    {
+      "authIdHal_s": "albin-teulet",
+      "authIdHal_i": "1424971",
+      "labStructName_s": "Sainsbury Laboratory Cambridge University",
+      "labStructId_i": "224174"
+    }
+  ],
+  "Mathilde Bergamelli": [
+    {
+      "authIdHal_s": "mathilde-bergamelli",
+      "authIdHal_i": "0",
+      "labStructName_s": "Karolinska Institutet = Karolinska Institute [Stockholm]",
+      "labStructId_i": "302344"
+    },
+    {
+      "authIdHal_s": "mathilde-bergamelli",
+      "authIdHal_i": "0",
+      "labStructName_s": "Karolinska University Hospital [Stockholm]",
+      "labStructId_i": "307368"
+    },
+    {
+      "authIdHal_s": "mathilde-bergamelli",
+      "authIdHal_i": "0",
+      "labStructName_s": "Institut Toulousain des Maladies Infectieuses et Inflammatoires",
+      "labStructId_i": "1612990"
+    }
+  ],
+  "Wyssal Abbassi": [
+    {
+      "authIdHal_s": "wyssal-abbassi",
+      "authIdHal_i": "812271",
+      "labStructName_s": "Tunis El Manar University [University of Tunis El Manar] [Tunisia] = Université de Tunis El Manar [Tunisie] = جامعة تونس المنار (ar)",
+      "labStructId_i": "207896"
+    }
+  ],
+  "Maëlle Banton": [
+    {
+      "authIdHal_s": "maëlle-banton",
+      "authIdHal_i": "1264928",
+      "labStructName_s": "Laboratoire de Géographie et d'Aménagement de Montpellier",
+      "labStructId_i": "1057890"
+    }
+  ],
+  "Sylvain Pioch": [
+    {
+      "authIdHal_s": "sylvain-pioch",
+      "authIdHal_i": "743484",
+      "labStructName_s": "Laboratoire de Géographie et d'Aménagement de Montpellier",
+      "labStructId_i": "1057890"
+    }
+  ],
+  "Djamel Gully": [
+    {
+      "authIdHal_s": "djamel-gully",
+      "authIdHal_i": "1168720",
+      "labStructName_s": "Plant Health Institute of Montpellier",
+      "labStructId_i": "1100829"
+    },
+    {
+      "authIdHal_s": "djamel-gully",
+      "authIdHal_i": "1168720",
+      "labStructName_s": "Laboratoire des symbioses tropicales et méditerranéennes",
+      "labStructId_i": "1100831"
+    }
+  ],
+  "Frédéric Martins": [
+    {
+      "authIdHal_s": "frédéric-martins",
+      "authIdHal_i": "982793",
+      "labStructName_s": "Neurocentre Magendie : Physiopathologie de la Plasticité Neuronale",
+      "labStructId_i": "1067841"
+    }
+  ],
+  "Paul Monsarrat": [
+    {
+      "authIdHal_s": "paul-monsarrat",
+      "authIdHal_i": "0",
+      "labStructName_s": "Geroscience and rejuvenation research center",
+      "labStructId_i": "1062050"
+    },
+    {
+      "authIdHal_s": "paul-monsarrat",
+      "authIdHal_i": "0",
+      "labStructName_s": "Service Odontologie et traitement dentaire - Faculté de chirurgie dentaire [CHU Toulouse]",
+      "labStructId_i": "232557"
+    }
+  ],
+  "Benoît Journé": [
+    {
+      "authIdHal_s": "benoît-journé",
+      "authIdHal_i": "173494",
+      "labStructName_s": "Laboratoire d'économie et de management de Nantes Atlantique",
+      "labStructId_i": "1088598"
+    }
+  ],
+  "Elodie Alessandri-Gradt": [
+    {
+      "authIdHal_s": "elodie-alessandri-gradt",
+      "authIdHal_i": "1046454",
+      "labStructName_s": "Dynamique Microbienne associée aux Infections Urinaires et Respiratoires",
+      "labStructId_i": "1088762"
+    }
+  ],
+  "Diala Kantar": [
+    {
+      "authIdHal_s": "diala-kantar",
+      "authIdHal_i": "1349955",
+      "labStructName_s": "Protéomique, Réponse Inflammatoire et Spectrométrie de Masse (PRISM) - U 1192",
+      "labStructId_i": "443423"
+    }
+  ],
+  "Shin Okazaki": [
+    {
+      "authIdHal_s": "shin-okazaki",
+      "authIdHal_i": "0",
+      "labStructName_s": "Graduate School of Agriculture, Tokyo University of Agriculture, 1-1-1, Sakuragaoka, Setagaya-Ku, Tokyo 156 - 8502, Japan.",
+      "labStructId_i": "1376008"
+    }
+  ],
+  "Etienne Coyaud": [
+    {
+      "authIdHal_s": "etienne-coyaud",
+      "authIdHal_i": "1180207",
+      "labStructName_s": "Protéomique, Réponse Inflammatoire et Spectrométrie de Masse (PRISM) - U 1192",
+      "labStructId_i": "443423"
+    }
+  ],
+  "Michael Myers": [
+    {
+      "authIdHal_s": "michael-myers",
+      "authIdHal_i": "0",
+      "labStructName_s": "University of Auckland [Auckland]",
+      "labStructId_i": "160272"
+    }
+  ],
+  "Anthony Beudaert": [
+    {
+      "authIdHal_s": "anthony-beudaert",
+      "authIdHal_i": "1370139",
+      "labStructName_s": "Centre d'Etude et de Recherche Travail Organisation Pouvoir",
+      "labStructId_i": "1612899"
+    }
+  ],
+  "Peter Mergaert": [
+    {
+      "authIdHal_s": "peter-mergaert",
+      "authIdHal_i": "749107",
+      "labStructName_s": "Institut de Biologie Intégrative de la Cellule",
+      "labStructId_i": "414518"
+    }
+  ],
+  "Haiwei Luo": [
+    {
+      "authIdHal_s": "haiwei-luo",
+      "authIdHal_i": "0",
+      "labStructName_s": "school of life sciences and state key laboratory of agrobiotechnoly, chinese university of hong kong",
+      "labStructId_i": "1634781"
+    }
+  ],
+  "Anaïs Boutru Creveuil": [
+    {
+      "authIdHal_s": "anaïs-boutru-creveuil",
+      "authIdHal_i": "1092428",
+      "labStructName_s": "Dauphine Recherches en Management",
+      "labStructId_i": "1032"
+    },
+    {
+      "authIdHal_s": "anaïs-boutru-creveuil",
+      "authIdHal_i": "1092428",
+      "labStructName_s": "Université Paris Dauphine-PSL",
+      "labStructId_i": "300302"
+    },
+    {
+      "authIdHal_s": "anaïs-boutru-creveuil",
+      "authIdHal_i": "1092428",
+      "labStructName_s": "Dauphine Recherches en Management - MLAB",
+      "labStructId_i": "39394"
+    },
+    {
+      "authIdHal_s": "anaïs-boutru-creveuil",
+      "authIdHal_i": "1092428",
+      "labStructName_s": "M-Lab",
+      "labStructId_i": "43260"
+    }
+  ],
+  "Mélanie Sargeac": [
+    {
+      "authIdHal_s": "mélanie-sargeac",
+      "authIdHal_i": "1634999",
+      "labStructName_s": "Centre Maurice Halbwachs",
+      "labStructId_i": "1224858"
+    }
+  ],
+  "Stéphanie Balor": [
+    {
+      "authIdHal_s": "stéphanie-balor",
+      "authIdHal_i": "1480687",
+      "labStructName_s": "Centre de Biologie Intégrative",
+      "labStructId_i": "1612905"
+    }
+  ],
+  "Lhorane Lobjois": [
+    {
+      "authIdHal_s": "lhorane-lobjois",
+      "authIdHal_i": "0",
+      "labStructName_s": "Institut Toulousain des Maladies Infectieuses et Inflammatoires",
+      "labStructId_i": "1612990"
+    }
+  ],
+  "Valentine Levacque": [
+    {
+      "authIdHal_s": "valentine-levacque",
+      "authIdHal_i": "0",
+      "labStructName_s": "Laboratoire Interdisciplinaire de Recherches « Sociétés, Sensibilités, Soin »",
+      "labStructId_i": "1006684"
+    }
+  ],
+  "Norélia Voiseux": [
+    {
+      "authIdHal_s": "norélia-voiseux",
+      "authIdHal_i": "0",
+      "labStructName_s": "LAB IAE Paris - Sorbonne",
+      "labStructId_i": "1154480"
+    },
+    {
+      "authIdHal_s": "norélia-voiseux",
+      "authIdHal_i": "1252682",
+      "labStructName_s": "Régie des Transports Métropolitains",
+      "labStructId_i": "1201777"
+    }
+  ],
+  "Louis Casteilla": [
+    {
+      "authIdHal_s": "louis-casteilla",
+      "authIdHal_i": "0",
+      "labStructName_s": "Geroscience and rejuvenation research center",
+      "labStructId_i": "1062050"
+    },
+    {
+      "authIdHal_s": "louis-casteilla",
+      "authIdHal_i": "852377",
+      "labStructName_s": "STROMALab",
+      "labStructId_i": "518989"
+    }
+  ],
+  "Anne Lorsignol": [
+    {
+      "authIdHal_s": "anne-lorsignol",
+      "authIdHal_i": "761328",
+      "labStructName_s": "STROMALab",
+      "labStructId_i": "518989"
+    }
+  ],
+  "Lucie Franco": [
+    {
+      "authIdHal_s": "lucie-franco",
+      "authIdHal_i": "0",
+      "labStructName_s": "Université de Bordeaux",
+      "labStructId_i": "259761"
+    }
+  ],
+  "Emma Bordes": [
+    {
+      "authIdHal_s": "emma-bordes",
+      "authIdHal_i": "0",
+      "labStructName_s": "Institut Toulousain des Maladies Infectieuses et Inflammatoires",
+      "labStructId_i": "1612990"
+    }
+  ],
+  "Quentin Fondu": [
+    {
+      "authIdHal_s": "quentin-fondu",
+      "authIdHal_i": "183613",
+      "labStructName_s": "Centre européen de sociologie et de science politique",
+      "labStructId_i": "161589"
+    }
+  ],
+  "Gisela D’angelo": [
+    {
+      "authIdHal_s": "gisela-d’angelo",
+      "authIdHal_i": "738788",
+      "labStructName_s": "Biologie Cellulaire et Cancer",
+      "labStructId_i": "580753"
+    }
+  ],
+  "Frantz Rowe": [
+    {
+      "authIdHal_s": "frantz-rowe",
+      "authIdHal_i": "920979",
+      "labStructName_s": "Laboratoire d'économie et de management de Nantes Atlantique",
+      "labStructId_i": "1088598"
+    }
+  ],
+  "Stéphanie Chasserio": [
+    {
+      "authIdHal_s": "stéphanie-chasserio",
+      "authIdHal_i": "0",
+      "labStructName_s": "SKEMA Business School",
+      "labStructId_i": "214127"
+    }
+  ],
+  "Jean-Christophe Plantier": [
+    {
+      "authIdHal_s": "jean-christophe-plantier",
+      "authIdHal_i": "1248186",
+      "labStructName_s": "Dynamique Microbienne associée aux Infections Urinaires et Respiratoires",
+      "labStructId_i": "1088762"
+    }
+  ],
+  "Diane Peurichard": [
+    {
+      "authIdHal_s": "diane-peurichard",
+      "authIdHal_i": "1090704",
+      "labStructName_s": "Compréhension mathématique multi-échelles d’écosystèmes vivants complexes avec structures émergentes",
+      "labStructId_i": "1200232"
+    }
+  ],
+  "Caroline Laroye": [
+    {
+      "authIdHal_s": "caroline-laroye",
+      "authIdHal_i": "1130791",
+      "labStructName_s": "Centre Hospitalier Régional Universitaire de Nancy",
+      "labStructId_i": "300157"
+    }
+  ],
+  "Patrick Ruestchmann": [
+    {
+      "authIdHal_s": "patrick-ruestchmann",
+      "authIdHal_i": "0",
+      "labStructName_s": "Centre interarmées de concepts, de doctrines et d'expérimentations",
+      "labStructId_i": "1922993"
+    }
+  ],
+  "Jean-Philippe Echard": [
+    {
+      "authIdHal_s": "jean-philippe-echard",
+      "authIdHal_i": "11920",
+      "labStructName_s": "Laboratoire de recherche et de restauration [Musée de la Musique]",
+      "labStructId_i": "215753"
+    }
+  ],
+  "Mathieu Feunteun": [
+    {
+      "authIdHal_s": "mathieu-feunteun",
+      "authIdHal_i": "1401803",
+      "labStructName_s": "Sorbonne Université",
+      "labStructId_i": "413221"
+    },
+    {
+      "authIdHal_s": "mathieu-feunteun",
+      "authIdHal_i": "1401803",
+      "labStructName_s": "Sorbonne, Identités, relations internationales et civilisations de l’Europe",
+      "labStructId_i": "542218"
+    }
+  ],
+  "Grima François": [
+    {
+      "authIdHal_s": "grima-françois",
+      "authIdHal_i": "0",
+      "labStructName_s": "Institut de Recherche en Gestion",
+      "labStructId_i": "1004418"
+    }
+  ],
+  "Enguerrand Ducourtil": [
+    {
+      "authIdHal_s": "enguerrand-ducourtil",
+      "authIdHal_i": "0",
+      "labStructName_s": "Aix Marseille Université",
+      "labStructId_i": "198056"
+    },
+    {
+      "authIdHal_s": "enguerrand-ducourtil",
+      "authIdHal_i": "0",
+      "labStructName_s": "Centre d'études supérieures de la Marine",
+      "labStructId_i": "463753"
+    }
+  ],
+  "Amandine Burgevin": [
+    {
+      "authIdHal_s": "amandine-burgevin",
+      "authIdHal_i": "1654124",
+      "labStructName_s": "Université Paris-Panthéon-Assas",
+      "labStructId_i": "1091427"
+    },
+    {
+      "authIdHal_s": "amandine-burgevin",
+      "authIdHal_i": "1654124",
+      "labStructName_s": "Laboratoire de recherche en sciences de gestion Panthéon-Assas",
+      "labStructId_i": "1096497"
+    }
+  ],
+  "Gilbert Kientega": [
+    {
+      "authIdHal_s": "gilbert-kientega",
+      "authIdHal_i": "1655891",
+      "labStructName_s": "Institut de Recherche en Gestion",
+      "labStructId_i": "1004418"
+    }
+  ],
+  "Hawa Dembelé": [
+    {
+      "authIdHal_s": "hawa-dembelé",
+      "authIdHal_i": "0",
+      "labStructName_s": "Institut d'Administration des Entreprises - Paris-Est",
+      "labStructId_i": "176728"
+    }
+  ],
+  "Michel Naim": [
+    {
+      "authIdHal_s": "michel-naim",
+      "authIdHal_i": "0",
+      "labStructName_s": "European Business School Paris",
+      "labStructId_i": "192527"
+    }
+  ],
+  "Saeed Nehme": [
+    {
+      "authIdHal_s": "saeed-nehme",
+      "authIdHal_i": "1758357",
+      "labStructName_s": "Institut de Recherche en Gestion",
+      "labStructId_i": "1004418"
+    }
+  ],
+  "Agnès Lattuati-Derieux": [
+    {
+      "authIdHal_s": "agnès-lattuati-derieux",
+      "authIdHal_i": "0",
+      "labStructName_s": "Centre de Recherche pour la Conservation des Collections",
+      "labStructId_i": "60534"
+    }
+  ],
+  "Sophie Cros": [
+    {
+      "authIdHal_s": "sophie-cros",
+      "authIdHal_i": "172296",
+      "labStructName_s": "Normandie Innovation Marché Entreprise Consommation",
+      "labStructId_i": "190306"
+    }
+  ],
+  "Jean-Marie Kowalski": [
+    {
+      "authIdHal_s": "jean-marie-kowalski",
+      "authIdHal_i": "1150922",
+      "labStructName_s": "Institut de Recherche de l'Ecole Navale",
+      "labStructId_i": "13094"
+    },
+    {
+      "authIdHal_s": "jean-marie-kowalski",
+      "authIdHal_i": "1150922",
+      "labStructName_s": "Histoire et Archéologie maritimes",
+      "labStructId_i": "542205"
+    }
+  ],
+  "Alice Monnier": [
+    {
+      "authIdHal_s": "alice-monnier",
+      "authIdHal_i": "1367525",
+      "labStructName_s": "Centre d'études et de recherches appliquées à la gestion",
+      "labStructId_i": "1043181"
+    }
+  ],
+  "Sylvie Gomes": [
+    {
+      "authIdHal_s": "sylvie-gomes",
+      "authIdHal_i": "0",
+      "labStructName_s": "Centre de Recherche pour la Conservation des Collections",
+      "labStructId_i": "60534"
+    }
+  ],
+  "Sophie Tirat": [
+    {
+      "authIdHal_s": "sophie-tirat",
+      "authIdHal_i": "0",
+      "labStructName_s": "Systèmes et Applications des Technologies de l'Information et de l'Energie",
+      "labStructId_i": "1194"
+    },
+    {
+      "authIdHal_s": "sophie-tirat",
+      "authIdHal_i": "0",
+      "labStructName_s": "Laboratoire de recherche et de restauration [Musée de la Musique]",
+      "labStructId_i": "215753"
+    },
+    {
+      "authIdHal_s": "sophie-tirat",
+      "authIdHal_i": "0",
+      "labStructName_s": "Centre de Recherche pour la Conservation des Collections",
+      "labStructId_i": "60534"
+    }
+  ],
+  "Sylvie Thao-Heu": [
+    {
+      "authIdHal_s": "sylvie-thao-heu",
+      "authIdHal_i": "0",
+      "labStructName_s": "Centre de Recherche pour la Conservation des Collections",
+      "labStructId_i": "60534"
     }
   ]
 }

@@ -517,6 +517,15 @@ def map_domains(codes_str:str=None, map:dict=None):
 
 
 #====================================================AXE===========================================================#
+## ref : 
+# | Code | Nom de l'axe |
+# | --- | --- |
+# | IRG_AXE1 | Performances et responsabilités |
+# | IRG_AXE2 | Société de services et services à la société |
+# | IRG_AXE3 | Innovations, transformations et résistances organisationnelles et sociétales |
+# | IRG_AXE4 | Ouvrages pédagogiques 
+
+
 def extract_irg_axes(text):
     """
     把 classification_s 字段中的值:
@@ -525,7 +534,13 @@ def extract_irg_axes(text):
         IRG_AXE 3
         IRG_AXE1IRG_AXE3
         IRG_AXE2 – Sociétés de services et services à la société (A society of services and services to society)
-        Axe_1            
+        Axe_1     
+
+        après 2026:       
+        IRG_AXE_A
+        IRG_axeB
+        Axe D « Transformations du travail et de la santé »
+        Transformations du travail et de la santé
 
     re.findall(pattern, text)
     \s* 允许space, *表示0或多个！
@@ -562,6 +577,132 @@ def clean_axe_from_classification(df,axe_name='axe'):
     return df
 
 
+#=======NEW VERSION: AXE ABCDE+1234 (depuis 05/12/26)==========
+import pandas as pd
+import re
+import unicodedata
+
+# Référentiel des axes de l'IRG
+IRG_AXES_REFERENCE = {
+    # Anciens axes
+    "1": "Performances et responsabilités",
+    "2": "Société de services et services à la société",
+    "3": "Innovations, transformations et résistances organisationnelles et sociétales",
+    "4": "Ouvrages pédagogiques",
+
+    # Nouveaux axes
+    "A": "Durabilité des territoires, vulnérabilités et inclusion",
+    "B": "Innovations pédagogiques et dynamiques des universités",
+    "C": "Soutenabilité des modèles et pratiques de gestion responsables",
+    "D": "Transformations du travail et de la santé",
+    "E": "Transitions numériques, appropriations et résistances"
+}
+
+# 正则表达式解释：
+# axe	定位关键词 axe
+# [\s_]*	忽略任意数量的空格和下划线
+# ([1-4A-E])	只提取合法的数字或字母
+# (?=...)	判断 code 后面的字符是否合法
+# re.IGNORECASE	忽略大小写
+# .upper()	统一将字母转换为大写
+
+def normalize_text(text):
+    """
+    Normalise le texte pour faciliter la comparaison :
+    - minuscules
+    - suppression des accents
+    - normalisation de la ponctuation et des espaces
+    """
+    text = text.strip().lower()
+
+    text = unicodedata.normalize("NFKD", text)
+    text = "".join(
+        c for c in text if not unicodedata.combining(c)
+    )
+
+    text = re.sub(r"[^\w\s]", " ", text)
+    text = re.sub(r"\s+", " ", text)
+
+    return text.strip()
+
+
+def extract_irg_axes(text):
+    """
+    Extrait les axes IRG depuis classification_s.
+
+    Logic :
+    1. Prend le chiffre (1-4) ou la lettre (A-E)
+       après "axe" ou "irg", en ignorant les espaces et "_".
+    2. Si aucun code trouvé, compare le texte
+       avec les intitulés du référentiel.
+    3. Si aucun axe identifié, renvoie None.
+    4. Si plusieurs axes, les sépare par "; ".
+    """
+    if pd.isna(text):
+        return None
+
+    text = str(text).strip()
+
+    if not text:
+        return None
+
+    # 1. Extraction des codes explicites
+    matches = re.findall(
+        r"(?:axe[\s_]*|irg[\s_]+)([1-4A-E])(?=irg|axe|[^a-z0-9]|$)",
+        text,
+        flags=re.IGNORECASE
+    )
+
+    if matches:
+        matches = [m.upper() for m in matches]
+
+        # Suppression des doublons en conservant l'ordre
+        return "; ".join(dict.fromkeys(matches))
+
+    # 2. Comparaison avec les intitulés de référence
+    normalized_text = normalize_text(text)
+
+    matches = [
+        code
+        for code, label in IRG_AXES_REFERENCE.items()
+        if normalize_text(label) in normalized_text
+    ]
+
+    if matches:
+        return "; ".join(matches)
+
+    # 3. Aucun axe identifié
+    return None
+
+
+
+def clean_axe_from_classification(df, axe_name="axe"):
+    """
+    Nettoie classification_s et crée une colonne axe.
+
+    Valeurs possibles :
+    - anciens axes : 1, 2, 3, 4
+    - nouveaux axes : A, B, C, D, E
+    - plusieurs axes : séparés par "; "
+    - aucun axe identifié : None
+    """
+
+    idx = df.columns.get_loc("classification_s")
+
+    axe_values = df["classification_s"].apply(extract_irg_axes)
+
+    if axe_name in df.columns:
+        # Mise à jour si la colonne existe déjà
+        df[axe_name] = axe_values
+    else:
+        # Insertion après classification_s
+        df.insert(
+            loc=idx + 1,
+            column=axe_name,
+            value=axe_values
+        )
+
+    return df
 
 
 
@@ -1148,6 +1289,14 @@ def process_df(df, DOMAIN_MAP,
     #-------------axe------------------
     if "classification_s" in df.columns:
         df=clean_axe_from_classification(df)
+        # test:
+        unmatched = df.loc[
+            df["classification_s"].notna() & df["axe"].isna(),
+            "classification_s"
+        ].value_counts()
+        st.write(unmatched)
+
+
     st.write(f"✔ Axes nettoyés!")
     missing_data_warning(df, col='axe', show_distribution=True)
     st.markdown("<br>", unsafe_allow_html=True)
