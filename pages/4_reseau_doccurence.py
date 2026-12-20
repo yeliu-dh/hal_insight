@@ -169,7 +169,6 @@ if "uploaded_df" in st.session_state and st.session_state.uploaded_df is not Non
             st.write(f"💡 Déplacez les mots avec le souri pour une visualisation plus claire.  \n"
                     f"- la taille des textes représente leur fréquence dans le texte,  \n"
                     f"- la largeur de ligne représente leur fréquence.\n"
-                    f"- type : {network_type} ! "
             )
 
             if network_type=="global":
