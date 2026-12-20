@@ -795,7 +795,7 @@ def generate_shared_keywords_network(
                 freq,
                 min_author_freq,
                 max_author_freq,
-                min_size=20,
+                min_size=22,
                 max_size=80
             )
 

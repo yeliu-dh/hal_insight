@@ -58,18 +58,34 @@ if "uploaded_df" in st.session_state and st.session_state.uploaded_df is not Non
 
     # ---rules---
     st.markdown("""                
-        Nous construisons un réseau bipartite reliant les auteurs aux mots les plus fréquents qu'il utilisent dans les textes au choix (mots-cles, résumé, texte intégral)
+        Nous construisons 2 types de réseaux reliant les auteurs aux mots les plus fréquents qu'il utilisent dans les textes au choix (mots-cles, résumé, texte intégral)
         
+        1. **Réseau bipartite**
         - Chaque nœud représente soit un auteur, soit un mot-clé.
         - Les nœuds auteurs sont colorés selon leur structure primaire, ceux affiliés à l'IRG sont en rouge, les autres sont en blue.
+        - Pour chaque auteur, seuls les **n** mots les plus fréquents sont retenus.
+        - Seules les associations auteur–mot dont la fréquence est supérieure ou égale à un seuil minimal sont conservées(**min_freq**). 
+
+                   
+        2. **Réseau centré sur les mots partagés**
+        - Chaque groupe est organisé autour d’un mot et des auteurs qui l’utilisent.
+        - Un même auteur peut apparaître dans plusieurs groupes.
+        - Seules les associations auteur–mot dont la fréquence est supérieure ou égale à un seuil minimal sont conservées (**min_freq**).
+        - Après ce premier filtrage, seuls les mots associés à au moins **k** auteurs distincts sont représentés. \n
+
+        **Afin d’améliorer la lisibilité du réseau :**
         - L'arête entre un auteur et un mot est **pondéré par la fréquence d'utilisation d'un mot par cet auteur**. 
         - Dans l'annotation des nœuds, on indique: pour l'auteur, sa structure primaire et **le nombre total d'utilisations des mots fréquents**; pour le mot fréquent, **le nombre total d'utilisation par des auteurs**.
+     
 
-        Afin d’améliorer la lisibilité du réseau :
-        - seules les associations auteur–mot-clé dont la fréquence dépasse un seuil minimal sont conservées ;
-        - pour chaque auteur, seuls les n mots-clés les plus fréquents sont retenus.
+
         """
     )
+
+    # - seules les associations auteur–mot-clé dont la fréquence dépasse un seuil minimal sont conservées ;
+    # - pour chaque auteur, seuls les n mots-clés les plus fréquents sont retenus.
+        
+            
     st.markdown("<br>", unsafe_allow_html=True)
 
     #=============================================PARAMS==========================================#
@@ -114,7 +130,7 @@ if "uploaded_df" in st.session_state and st.session_state.uploaded_df is not Non
         options=["global", "keyword_centered"],
         format_func=lambda x: {
             "global": "Réseau bipartite global",
-            "keyword_centered": "Réseau centré sur les mots fréquents"
+            "keyword_centered": "Réseau centré sur les mots clés"
         }[x],
         horizontal=True
     )
