@@ -154,12 +154,6 @@ if "uploaded_df" in st.session_state and st.session_state.uploaded_df is not Non
             "⬇️ Nombre minimal d'auteurs associé à un mot clé:", 
             min_value=2, max_value=10, value=2, step=1, key="min_author"
         )
-        st.markdown("<br>", unsafe_allow_html=True)
-
-        # if "abstract_s" in options: #or "full_text" in options:
-        #     st.info('💡​ Les résumés inclus, la fréquence minimale >= 10 recommendée.')
-        #             # f'Les textes intégraux inclus, la fréquence minimale >= 50 recommendée.')
-
 
     st.markdown("<br>", unsafe_allow_html=True)
 
@@ -183,16 +177,15 @@ if "uploaded_df" in st.session_state and st.session_state.uploaded_df is not Non
                     f"<h3 style='text-align: center;'>Réseau d'occurence auteurs-mots clés</h3>",
                     unsafe_allow_html=True
                 ) #居中显示大标题
-
         
                 generate_network(df=df.copy(), options=options, stopwords=user_stopwords, author_structure=author_structure, n=n, min_freq=min_freq)
-                # generate_network(df, options, author_structure=author_structure, n=n, stopwords=user_stopwords, min_freq=min_freq)
+
+
             elif network_type=="keyword_centered":
                 st.markdown(
                             f"<h3 style='text-align: center;'>Réseau d'occurence centré sur les mots clés</h3>",
                             unsafe_allow_html=True
                         ) 
-
                 
                 generate_shared_keywords_network(
                     df=df.copy(),
