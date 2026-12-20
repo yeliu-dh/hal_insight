@@ -154,6 +154,7 @@ def preprocess_text(text, user_stopwords=None, lang='fr'):
     text = re.sub(r"\s+", " ", text).strip()
     
     # lemmatize + 去停用词
+    # simplelemma允许输入一个tuple作为lang！
     clean_tokens = [simplemma.lemmatize(word, lang=lang) for word in text.split()]
     clean_text = " ".join([w for w in clean_tokens if w.isalpha() and w not in stopwords])
     

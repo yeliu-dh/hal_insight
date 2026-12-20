@@ -1527,8 +1527,8 @@
     {
       "authIdHal_s": "julian-alvarez",
       "authIdHal_i": "1228850",
-      "labStructName_s": "Institut national supérieur du professorat et de l'éducation - Académie de Lille - Hauts-de-France",
-      "labStructId_i": "1059535"
+      "labStructName_s": "Groupe d'Études et de Recherche Interdisciplinaire en Information et COmmunication - ULR 4073",
+      "labStructId_i": "39707"
     },
     {
       "authIdHal_s": "julian-alvarez",
@@ -1539,8 +1539,26 @@
     {
       "authIdHal_s": "julian-alvarez",
       "authIdHal_i": "1228850",
-      "labStructName_s": "Groupe d'Études et de Recherche Interdisciplinaire en Information et COmmunication - ULR 4073",
-      "labStructId_i": "39707"
+      "labStructName_s": "Institut national supérieur du professorat et de l'éducation - Académie de Lille - Hauts-de-France",
+      "labStructId_i": "1059535"
+    },
+    {
+      "authIdHal_s": "julian-alvarez",
+      "authIdHal_i": "1228850",
+      "labStructName_s": "Centre de Recherche en Informatique, Signal et Automatique de Lille - UMR 9189",
+      "labStructId_i": "410272"
+    },
+    {
+      "authIdHal_s": "julian-alvarez",
+      "authIdHal_i": "1228850",
+      "labStructName_s": "Immersive factory [France]",
+      "labStructId_i": "564453"
+    },
+    {
+      "authIdHal_s": "julian-alvarez",
+      "authIdHal_i": "1228850",
+      "labStructName_s": "École supérieure du professorat et de l'éducation - Lille Nord de France",
+      "labStructId_i": "268087"
     }
   ],
   "Jean-Philippe Denis": [
@@ -2364,6 +2382,12 @@
       "authIdHal_s": "andréa-gourmelen",
       "authIdHal_i": "5244",
       "labStructName_s": "Montpellier Research in Management",
+      "labStructId_i": "1100812"
+    },
+    {
+      "authIdHal_s": "andréa-gourmelen",
+      "authIdHal_i": "5244",
+      "labStructName_s": "Montpellier Research in Management",
       "labStructId_i": "1087123"
     },
     {
@@ -2375,14 +2399,20 @@
     {
       "authIdHal_s": "andréa-gourmelen",
       "authIdHal_i": "5244",
+      "labStructName_s": "Université de Montpellier",
+      "labStructId_i": "1100589"
+    },
+    {
+      "authIdHal_s": "andréa-gourmelen",
+      "authIdHal_i": "5244",
       "labStructName_s": "Montpellier Research in Management",
       "labStructId_i": "117385"
     },
     {
       "authIdHal_s": "andréa-gourmelen",
       "authIdHal_i": "5244",
-      "labStructName_s": "Montpellier Research in Management",
-      "labStructId_i": "1100812"
+      "labStructName_s": "Montpellier Research in Management - Marketing",
+      "labStructId_i": "1654648"
     }
   ],
   "Patrick Mathieu": [
@@ -2411,6 +2441,24 @@
       "authIdHal_i": "172783",
       "labStructName_s": "IAE Paris - Sorbonne Business School",
       "labStructId_i": "300334"
+    },
+    {
+      "authIdHal_s": "nathalie-raulet-croset",
+      "authIdHal_i": "172783",
+      "labStructName_s": "Centre de Recherche en Gestion",
+      "labStructId_i": "1172"
+    },
+    {
+      "authIdHal_s": "nathalie-raulet-croset",
+      "authIdHal_i": "172783",
+      "labStructName_s": "Pole de Recherche en Economie et Gestion",
+      "labStructId_i": "21109"
+    },
+    {
+      "authIdHal_s": "nathalie-raulet-croset",
+      "authIdHal_i": "172783",
+      "labStructName_s": "Centre de Recherche en Gestion I3",
+      "labStructId_i": "420706"
     }
   ],
   "Arnaud Lamy": [
@@ -5661,6 +5709,12 @@
       "authIdHal_i": "177028",
       "labStructName_s": "Laboratoire d'Economie et de Gestion de l'Ouest",
       "labStructId_i": "489734"
+    },
+    {
+      "authIdHal_s": "samuel-guillemot",
+      "authIdHal_i": "177028",
+      "labStructName_s": "Laboratoire Information, Coordination, Incitations",
+      "labStructId_i": "10889"
     }
   ],
   "Hamidou Sawadogo": [
@@ -10665,6 +10719,538 @@
       "authIdHal_i": "0",
       "labStructName_s": "Centre de Recherche pour la Conservation des Collections",
       "labStructId_i": "60534"
+    }
+  ],
+  "Ziad Malas": [
+    {
+      "authIdHal_s": "ziad-malas",
+      "authIdHal_i": "1099011",
+      "labStructName_s": "Laboratoire Gouvernance et Contrôle Organisationnel",
+      "labStructId_i": "233035"
+    },
+    {
+      "authIdHal_s": "ziad-malas",
+      "authIdHal_i": "1099011",
+      "labStructName_s": "Institut Universitaire de Technologie - Paul Sabatier",
+      "labStructId_i": "301366"
+    },
+    {
+      "authIdHal_s": "ziad-malas",
+      "authIdHal_i": "1099011",
+      "labStructName_s": "Laboratoire de Gestion et des Transitions Organisationnelles",
+      "labStructId_i": "1151738"
+    },
+    {
+      "authIdHal_s": "ziad-malas",
+      "authIdHal_i": "0",
+      "labStructName_s": "Institut Universitaire de Technologie - Paul Sabatier",
+      "labStructId_i": "301366"
+    },
+    {
+      "authIdHal_s": "ziad-malas",
+      "authIdHal_i": "0",
+      "labStructName_s": "IUT de Tarbes",
+      "labStructId_i": "302709"
+    },
+    {
+      "authIdHal_s": "ziad-malas",
+      "authIdHal_i": "1099011",
+      "labStructName_s": "Laboratoire de Gestion et des Transitions Organisationnelles",
+      "labStructId_i": "1612898"
+    },
+    {
+      "authIdHal_s": "ziad-malas",
+      "authIdHal_i": "1099011",
+      "labStructName_s": "IUT de Tarbes",
+      "labStructId_i": "302709"
+    }
+  ],
+  "Jean-Baptiste Suquet": [
+    {
+      "authIdHal_s": "jean-baptiste-suquet",
+      "authIdHal_i": "3161",
+      "labStructName_s": "Centre de Recherche en Gestion",
+      "labStructId_i": "1172"
+    },
+    {
+      "authIdHal_s": "jean-baptiste-suquet",
+      "authIdHal_i": "3161",
+      "labStructName_s": "Neoma Business School",
+      "labStructId_i": "232915"
+    },
+    {
+      "authIdHal_s": "jean-baptiste-suquet",
+      "authIdHal_i": "3161",
+      "labStructName_s": "Institut de Recherche en Gestion",
+      "labStructId_i": "57129"
+    },
+    {
+      "authIdHal_s": "jean-baptiste-suquet",
+      "authIdHal_i": "3161",
+      "labStructName_s": "Reims Management School",
+      "labStructId_i": "29241"
+    }
+  ],
+  "Damien Collard": [
+    {
+      "authIdHal_s": "damien-collard",
+      "authIdHal_i": "926428",
+      "labStructName_s": "Centre de Recherche en Gestion des Organisations",
+      "labStructId_i": "1064035"
+    },
+    {
+      "authIdHal_s": "damien-collard",
+      "authIdHal_i": "926428",
+      "labStructName_s": "Centre de Recherche en Gestion des Organisations (EA 7317)",
+      "labStructId_i": "496955"
+    },
+    {
+      "authIdHal_s": "damien-collard",
+      "authIdHal_i": "0",
+      "labStructName_s": "Centre de Recherche en Gestion",
+      "labStructId_i": "1172"
+    },
+    {
+      "authIdHal_s": "damien-collard",
+      "authIdHal_i": "926428",
+      "labStructName_s": "Université Marie et Louis Pasteur",
+      "labStructId_i": "1220467"
+    },
+    {
+      "authIdHal_s": "damien-collard",
+      "authIdHal_i": "926428",
+      "labStructName_s": "Laboratoire d'Economie et de Gestion",
+      "labStructId_i": "607"
+    },
+    {
+      "authIdHal_s": "damien-collard",
+      "authIdHal_i": "926428",
+      "labStructName_s": "Centre de Recherche en Gestion",
+      "labStructId_i": "1172"
+    },
+    {
+      "authIdHal_s": "damien-collard",
+      "authIdHal_i": "926428",
+      "labStructName_s": "Centre de Recherche en Gestion des Organisations (EA 7317)",
+      "labStructId_i": "1089499"
+    },
+    {
+      "authIdHal_s": "damien-collard",
+      "authIdHal_i": "926428",
+      "labStructName_s": "Centre de Recherche en Gestion des Organisations (EA 7317)",
+      "labStructId_i": "1088651"
+    },
+    {
+      "authIdHal_s": "damien-collard",
+      "authIdHal_i": "0",
+      "labStructName_s": "Centre de Recherche en Gestion des Organisations",
+      "labStructId_i": "1064035"
+    },
+    {
+      "authIdHal_s": "damien-collard",
+      "authIdHal_i": "926428",
+      "labStructName_s": "Centre de Recherche en Gestion des Organisations",
+      "labStructId_i": "1229404"
+    }
+  ],
+  "Denis Guiot": [
+    {
+      "authIdHal_s": "denis-guiot",
+      "authIdHal_i": "0",
+      "labStructName_s": "Dauphine Recherches en Management",
+      "labStructId_i": "1032"
+    },
+    {
+      "authIdHal_s": "denis-guiot",
+      "authIdHal_i": "842127",
+      "labStructName_s": "Dauphine Recherches en Management",
+      "labStructId_i": "1032"
+    }
+  ],
+  "Eloïse Sengès": [
+    {
+      "authIdHal_s": "eloïse-sengès",
+      "authIdHal_i": "0",
+      "labStructName_s": "Dauphine Recherches en Management",
+      "labStructId_i": "1032"
+    },
+    {
+      "authIdHal_s": "eloïse-sengès",
+      "authIdHal_i": "1244595",
+      "labStructName_s": "Toulouse School of Management Research",
+      "labStructId_i": "520525"
+    },
+    {
+      "authIdHal_s": "eloïse-sengès",
+      "authIdHal_i": "0",
+      "labStructName_s": "Laboratoire Gouvernance et Contrôle Organisationnel",
+      "labStructId_i": "233035"
+    },
+    {
+      "authIdHal_s": "eloïse-sengès",
+      "authIdHal_i": "0",
+      "labStructName_s": "Centre National de la Recherche Scientifique",
+      "labStructId_i": "441569"
+    },
+    {
+      "authIdHal_s": "eloïse-sengès",
+      "authIdHal_i": "0",
+      "labStructName_s": "Toulouse School of Management Research",
+      "labStructId_i": "520525"
+    },
+    {
+      "authIdHal_s": "eloïse-sengès",
+      "authIdHal_i": "0",
+      "labStructName_s": "Université Toulouse Capitole",
+      "labStructId_i": "81148"
+    }
+  ],
+  "Sandra Laporte": [
+    {
+      "authIdHal_s": "sandra-laporte",
+      "authIdHal_i": "1433941",
+      "labStructName_s": "Toulouse School of Management Research",
+      "labStructId_i": "520525"
+    }
+  ],
+  "Anni Borzeix": [
+    {
+      "authIdHal_s": "anni-borzeix",
+      "authIdHal_i": "847518",
+      "labStructName_s": "Centre de Recherche en Gestion",
+      "labStructId_i": "1172"
+    },
+    {
+      "authIdHal_s": "anni-borzeix",
+      "authIdHal_i": "847518",
+      "labStructName_s": "Pole de Recherche en Economie et Gestion",
+      "labStructId_i": "21109"
+    }
+  ],
+  "Malaurie Fauré": [
+    {
+      "authIdHal_s": "malaurie-fauré",
+      "authIdHal_i": "0",
+      "labStructName_s": "Toulouse School of Management Research",
+      "labStructId_i": "520525"
+    },
+    {
+      "authIdHal_s": "malaurie-fauré",
+      "authIdHal_i": "0",
+      "labStructName_s": "Lille University Management Lab - ULR 4999",
+      "labStructId_i": "1071874"
+    }
+  ],
+  "Marie Kerekes": [
+    {
+      "authIdHal_s": "marie-kerekes",
+      "authIdHal_i": "749725",
+      "labStructName_s": "Dauphine Recherches en Management",
+      "labStructId_i": "1032"
+    }
+  ],
+  "Sylvain Bureau": [
+    {
+      "authIdHal_s": "sylvain-bureau",
+      "authIdHal_i": "0",
+      "labStructName_s": "Centre de Recherche en Gestion",
+      "labStructId_i": "1172"
+    }
+  ],
+  "Marleen de Mul": [
+    {
+      "authIdHal_s": "marleen-de-mul",
+      "authIdHal_i": "0",
+      "labStructName_s": "Erasmus University Rotterdam",
+      "labStructId_i": "108657"
+    }
+  ],
+  "Isabelle Fabbricotti": [
+    {
+      "authIdHal_s": "isabelle-fabbricotti",
+      "authIdHal_i": "0",
+      "labStructName_s": "Erasmus University Rotterdam",
+      "labStructId_i": "108657"
+    }
+  ],
+  "Margot Dyen": [
+    {
+      "authIdHal_s": "margot-dyen",
+      "authIdHal_i": "169916",
+      "labStructName_s": "Institut de Recherche en Gestion et en Economie",
+      "labStructId_i": "432899"
+    }
+  ],
+  "Annick Tamaro": [
+    {
+      "authIdHal_s": "annick-tamaro",
+      "authIdHal_i": "0",
+      "labStructName_s": "Laboratoire d'Economie et de Gestion de l'Ouest",
+      "labStructId_i": "489734"
+    },
+    {
+      "authIdHal_s": "annick-tamaro",
+      "authIdHal_i": "1217341",
+      "labStructName_s": "Laboratoire d'Economie et de Gestion de l'Ouest",
+      "labStructId_i": "489734"
+    }
+  ],
+  "Laura Fiorini": [
+    {
+      "authIdHal_s": "laura-fiorini",
+      "authIdHal_i": "0",
+      "labStructName_s": "The BioRobotics Institute",
+      "labStructId_i": "218937"
+    },
+    {
+      "authIdHal_s": "laura-fiorini",
+      "authIdHal_i": "0",
+      "labStructName_s": "Unknown",
+      "labStructId_i": "318557"
+    }
+  ],
+  "Alexandre Lapeyre": [
+    {
+      "authIdHal_s": "alexandre-lapeyre",
+      "authIdHal_i": "871982",
+      "labStructName_s": "Laboratoire Gouvernance et Contrôle Organisationnel",
+      "labStructId_i": "233035"
+    },
+    {
+      "authIdHal_s": "alexandre-lapeyre",
+      "authIdHal_i": "871982",
+      "labStructName_s": "Institut Universitaire de Technologie - Paul Sabatier",
+      "labStructId_i": "301366"
+    }
+  ],
+  "David Pontille": [
+    {
+      "authIdHal_s": "david-pontille",
+      "authIdHal_i": "6053",
+      "labStructName_s": "Centre de Recherche en Gestion",
+      "labStructId_i": "1172"
+    }
+  ],
+  "Béatrice Fraenkel": [
+    {
+      "authIdHal_s": "béatrice-fraenkel",
+      "authIdHal_i": "0",
+      "labStructName_s": "Centre de Recherche en Gestion",
+      "labStructId_i": "1172"
+    }
+  ],
+  "Gaëlle Deharo": [
+    {
+      "authIdHal_s": "gaëlle-deharo",
+      "authIdHal_i": "0",
+      "labStructName_s": "Centre de Recherche en Gestion",
+      "labStructId_i": "1172"
+    }
+  ],
+  "Andrea Weihrauch": [
+    {
+      "authIdHal_s": "andrea-weihrauch",
+      "authIdHal_i": "0",
+      "labStructName_s": "Universiteit van Amsterdam = University of Amsterdam",
+      "labStructId_i": "120654"
+    }
+  ],
+  "Aurélien Rouquet": [
+    {
+      "authIdHal_s": "aurélien-rouquet",
+      "authIdHal_i": "0",
+      "labStructName_s": "Neoma Business School",
+      "labStructId_i": "232915"
+    }
+  ],
+  "Najoua Tahri": [
+    {
+      "authIdHal_s": "najoua-tahri",
+      "authIdHal_i": "1492639",
+      "labStructName_s": "Management et Pratiques Responsables",
+      "labStructId_i": "1654634"
+    },
+    {
+      "authIdHal_s": "najoua-tahri",
+      "authIdHal_i": "1492639",
+      "labStructName_s": "Montpellier Research in Management - Ressources Humaines",
+      "labStructId_i": "1654658"
+    },
+    {
+      "authIdHal_s": "najoua-tahri",
+      "authIdHal_i": "1492639",
+      "labStructName_s": "Université de Montpellier",
+      "labStructId_i": "1100589"
+    },
+    {
+      "authIdHal_s": "najoua-tahri",
+      "authIdHal_i": "1492639",
+      "labStructName_s": "Montpellier Research in Management",
+      "labStructId_i": "1100812"
+    },
+    {
+      "authIdHal_s": "najoua-tahri",
+      "authIdHal_i": "1492639",
+      "labStructName_s": "Laboratoire de Mesures Physiques, Université de Montpellier, Montpellier, France",
+      "labStructId_i": "1175829"
+    }
+  ],
+  "Rachel Boichot": [
+    {
+      "authIdHal_s": "rachel-boichot",
+      "authIdHal_i": "1036150",
+      "labStructName_s": "Université Marie et Louis Pasteur",
+      "labStructId_i": "1220467"
+    }
+  ],
+  "Jean-François Blanchette": [
+    {
+      "authIdHal_s": "jean-françois-blanchette",
+      "authIdHal_i": "0",
+      "labStructName_s": "Centre de Recherche en Gestion",
+      "labStructId_i": "1172"
+    }
+  ],
+  "Jeanne Albouy": [
+    {
+      "authIdHal_s": "jeanne-albouy",
+      "authIdHal_i": "179111",
+      "labStructName_s": "Laboratoire Gouvernance et Contrôle Organisationnel",
+      "labStructId_i": "233035"
+    },
+    {
+      "authIdHal_s": "jeanne-albouy",
+      "authIdHal_i": "179111",
+      "labStructName_s": "Laboratoire Interdisciplinaire Solidarités, Sociétés, Territoires",
+      "labStructId_i": "44429"
+    }
+  ],
+  "Kasia Tabeau": [
+    {
+      "authIdHal_s": "kasia-tabeau",
+      "authIdHal_i": "0",
+      "labStructName_s": "Unknown",
+      "labStructId_i": "318557"
+    }
+  ],
+  "Hervé Dumez": [
+    {
+      "authIdHal_s": "hervé-dumez",
+      "authIdHal_i": "0",
+      "labStructName_s": "Centre de Recherche en Gestion",
+      "labStructId_i": "1172"
+    }
+  ],
+  "Stéphanie Hemairia Clerc": [
+    {
+      "authIdHal_s": "stéphanie-hemairia-clerc",
+      "authIdHal_i": "1318468",
+      "labStructName_s": "Centre de Recherche en Gestion des Organisations",
+      "labStructId_i": "1064035"
+    }
+  ],
+  "Laure Amar": [
+    {
+      "authIdHal_s": "laure-amar",
+      "authIdHal_i": "0",
+      "labStructName_s": "Centre de Recherche en Gestion I3",
+      "labStructId_i": "420706"
+    }
+  ],
+  "Nathalie Maumon": [
+    {
+      "authIdHal_s": "nathalie-maumon",
+      "authIdHal_i": "1177318",
+      "labStructName_s": "Laboratoire Gouvernance et Contrôle Organisationnel",
+      "labStructId_i": "233035"
+    }
+  ],
+  "Dorothée Denayer": [
+    {
+      "authIdHal_s": "dorothée-denayer",
+      "authIdHal_i": "999261",
+      "labStructName_s": "Socio-Economie Environnement Développement",
+      "labStructId_i": "128834"
+    }
+  ],
+  "Thierry Delecolle": [
+    {
+      "authIdHal_s": "thierry-delecolle",
+      "authIdHal_i": "0",
+      "labStructName_s": "EDC Paris Business School",
+      "labStructId_i": "1005679"
+    }
+  ],
+  "Dilip Subramanian": [
+    {
+      "authIdHal_s": "dilip-subramanian",
+      "authIdHal_i": "0",
+      "labStructName_s": "Neoma Business School",
+      "labStructId_i": "232915"
+    }
+  ],
+  "Mathilde Durand": [
+    {
+      "authIdHal_s": "mathilde-durand",
+      "authIdHal_i": "0",
+      "labStructName_s": "URCA - UFR de Pharmacie",
+      "labStructId_i": "1088882"
+    }
+  ],
+  "Fournier Olivier": [
+    {
+      "authIdHal_s": "fournier-olivier",
+      "authIdHal_i": "0",
+      "labStructName_s": "NQT [Nos Quartiers ont des Talents]",
+      "labStructId_i": "480470"
+    }
+  ],
+  "Nathalie Raulet-Crozet": [
+    {
+      "authIdHal_s": "nathalie-raulet-crozet",
+      "authIdHal_i": "172783",
+      "labStructName_s": "IAE Paris - Sorbonne Business School",
+      "labStructId_i": "300334"
+    }
+  ],
+  "Gaëlle Dalbignat-Deharo": [
+    {
+      "authIdHal_s": "gaëlle-dalbignat-deharo",
+      "authIdHal_i": "0",
+      "labStructName_s": "ESCE – International Business School",
+      "labStructId_i": "479378"
+    }
+  ],
+  "Philippe Cadinot": [
+    {
+      "authIdHal_s": "philippe-cadinot",
+      "authIdHal_i": "1014668",
+      "labStructName_s": "Systèmes répartis et coopératifs",
+      "labStructId_i": "408318"
+    }
+  ],
+  "Francesco Giuliani": [
+    {
+      "authIdHal_s": "francesco-giuliani",
+      "authIdHal_i": "0",
+      "labStructName_s": "Fondazione Santa Lucia [IRCCS]",
+      "labStructId_i": "265431"
+    }
+  ],
+  "Bertrand Urien": [
+    {
+      "authIdHal_s": "bertrand-urien",
+      "authIdHal_i": "0",
+      "labStructName_s": "Laboratoire d'Economie et de Gestion de l'Ouest",
+      "labStructId_i": "489734"
+    }
+  ],
+  "Laurent Aldon": [
+    {
+      "authIdHal_s": "laurent-aldon",
+      "authIdHal_i": "752807",
+      "labStructName_s": "Institut Charles Gerhardt Montpellier - Institut de Chimie Moléculaire et des Matériaux de Montpellier",
+      "labStructId_i": "1100807"
     }
   ]
 }

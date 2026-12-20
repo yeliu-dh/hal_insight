@@ -10,7 +10,7 @@ import json
 
 #my utils
 from utils.upload import data_uploader, missing_data_warning, load_external_json
-from utils.reseau import generate_network
+from utils.reseau import generate_network, generate_shared_keywords_network
 
 st.set_page_config(page_title="HAL insight", page_icon="🛸",layout="wide")
 st.title("🌐Réseau d'occurences ")
@@ -107,31 +107,61 @@ if "uploaded_df" in st.session_state and st.session_state.uploaded_df is not Non
     )
     st.markdown("<br>", unsafe_allow_html=True)
 
-    
-    # --------------- top N mots pour un auteur ------------------
-    n = st.number_input(
-        " ⬆️ Top N mots pour un auteur:", 
-        min_value=1, max_value=100, value=10, step=1, key="top_n"
+
+    # ----------------type de réseau---------------
+    network_type = st.radio(
+        "Type de visualisation du réseau :",
+        options=["global", "keyword_centered"],
+        format_func=lambda x: {
+            "global": "Réseau bipartite global",
+            "keyword_centered": "Réseau centré sur les mots fréquents"
+        }[x],
+        horizontal=True
     )
-    st.markdown("<br>", unsafe_allow_html=True)
-    
-    # --------------- min_freq ------------------
-    min_freq = st.number_input(
-        "⬇️​ Fréquence minimale (>=):", 
-        min_value=1, max_value=100, value=3, step=1, key="min_freq"
-    )
-    
-    if "abstract_s" in options: #or "full_text" in options:
-        st.info('💡​ Les résumés inclus, la fréquence minimale >= 10 recommendée.')
-                # f'Les textes intégraux inclus, la fréquence minimale >= 50 recommendée.')
 
     st.markdown("<br>", unsafe_allow_html=True)
-    
 
-    # #----------------------------langue?----------------------
-    # wc_par_lang = st.checkbox("Afficher par langue ?", value=False, key="wc_lang")#key用于储存在session state中
-    # missing_data_warning(df, col="language_s", map={"language_s":'langue'}, show_distribution=True)
+    if network_type=="global":
+        # --------------- top N mots pour un auteur ------------------
+        n = st.number_input(
+            " ⬆️ Top N mots pour un auteur:", 
+            min_value=1, max_value=100, value=10, step=1, key="top_n"
+        )
+        st.markdown("<br>", unsafe_allow_html=True)
+        
+        # --------------- min_freq ------------------
+        min_freq = st.number_input(
+            "⬇️​ Fréquence minimale d'occurrence entre un mot et un auteur (>=):", 
+            min_value=1, max_value=100, value=3, step=1, key="min_freq"
+        )
+        
+        if "abstract_s" in options: #or "full_text" in options:
+            st.info('💡​ Les résumés inclus, la fréquence minimale >= 10 recommendée.')
+                    # f'Les textes intégraux inclus, la fréquence minimale >= 50 recommendée.')
 
+
+
+    # 设置不同类型rs的默认min_freq和n：
+    elif network_type=="keyword_centered":
+       
+        # --------------- min_freq ------------------
+        min_freq = st.number_input(
+            "⬇️​ Fréquence minimale d'occurrence entre un mot et un auteur (>=):", 
+            min_value=1, max_value=100, value=3, step=1, key="min_freq"
+        )
+        # ---------------  Nombre minimal K d'auteurs associé à un mot clé ------------------
+        k = st.number_input(
+            "⬇️ Nombre minimal d'auteurs associé à un mot clé:", 
+            min_value=2, max_value=10, value=2, step=1, key="min_author"
+        )
+        st.markdown("<br>", unsafe_allow_html=True)
+
+        # if "abstract_s" in options: #or "full_text" in options:
+        #     st.info('💡​ Les résumés inclus, la fréquence minimale >= 10 recommendée.')
+        #             # f'Les textes intégraux inclus, la fréquence minimale >= 50 recommendée.')
+
+
+    st.markdown("<br>", unsafe_allow_html=True)
 
 
     #==========================générer================================
@@ -144,13 +174,31 @@ if "uploaded_df" in st.session_state and st.session_state.uploaded_df is not Non
         with st.spinner("Générer..."):
             st.write(f"💡 Déplacez les mots avec le souri pour une visualisation plus claire.  \n"
                     f"- la taille des textes représente leur fréquence dans le texte,  \n"
-                    f"- la largeur de ligne représente leur fréquence."
+                    f"- la largeur de ligne représente leur fréquence.\n"
+                    f"- type : {network_type} ! "
             )
 
-            st.markdown(
-                f"<h3 style='text-align: center;'>Réseau d'occurence auteurs-mots clés</h3>",
-                unsafe_allow_html=True
-            ) #居中显示大标题
-            generate_network(df, options=options, stopwords=user_stopwords, author_structure=author_structure, n=n, min_freq=min_freq)
-            # generate_network(df, options, author_structure=author_structure, n=n, stopwords=user_stopwords, min_freq=min_freq)
+            if network_type=="global":
+                st.markdown(
+                    f"<h3 style='text-align: center;'>Réseau d'occurence auteurs-mots clés</h3>",
+                    unsafe_allow_html=True
+                ) #居中显示大标题
 
+        
+                generate_network(df=df.copy(), options=options, stopwords=user_stopwords, author_structure=author_structure, n=n, min_freq=min_freq)
+                # generate_network(df, options, author_structure=author_structure, n=n, stopwords=user_stopwords, min_freq=min_freq)
+            elif network_type=="keyword_centered":
+                st.markdown(
+                            f"<h3 style='text-align: center;'>Réseau d'occurence centré sur les mots clés</h3>",
+                            unsafe_allow_html=True
+                        ) 
+
+                
+                generate_shared_keywords_network(
+                    df=df.copy(),
+                    options=options,
+                    stopwords=user_stopwords,
+                    author_structure=author_structure,
+                    min_freq=min_freq,
+                    k=k
+                )
